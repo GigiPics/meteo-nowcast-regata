@@ -1,0 +1,174 @@
+{
+  "schema_version": "forecast_context.v1",
+  "kind": "daily_forecast",
+  "event": {
+    "name": "Allenamento Poetto",
+    "class": "470 / Nacra 17",
+    "venue": "Cagliari / Poetto",
+    "race_area": "Poetto centrale",
+    "valid_date": "2026-11-15",
+    "start_time_local": "09:00",
+    "time_window_local": {
+      "from": "09:00",
+      "to": "16:00"
+    },
+    "forecast_center": {
+      "lat": 39.206,
+      "lon": 9.181
+    },
+    "timezone": "Europe/Rome"
+  },
+  "reliability": {
+    "overall": "medio-bassa",
+    "wind": "rinforzoO non condivisoECMWF/PWG"
+  },
+  "wind": {
+    "central_speed_kn": "9–14ore12–15condizionato",
+    "central_direction_deg": "250–280",
+    "direction_reference": "magnetic",
+    "gusts_kn": "16–21,alto23",
+    "hourly": [
+      {
+        "h": "09:00",
+        "speed_kn_range": [
+          4,
+          8
+        ],
+        "alternative": "1–5kn",
+        "direction_deg_range": [
+          220,
+          260
+        ]
+      },
+      {
+        "h": "10:00",
+        "speed_kn_range": [
+          4,
+          8
+        ],
+        "alternative": "1–5kn",
+        "direction_deg_range": [
+          220,
+          260
+        ]
+      },
+      {
+        "h": "11:00",
+        "speed_kn_range": [
+          7,
+          11
+        ],
+        "alternative": "1–5kn",
+        "direction_deg_range": [
+          220,
+          260
+        ]
+      },
+      {
+        "h": "12:00",
+        "speed_kn_range": [
+          10,
+          14
+        ],
+        "alternative": "1–5kn",
+        "direction_deg_range": [
+          250,
+          280
+        ]
+      },
+      {
+        "h": "13:00",
+        "speed_kn_range": [
+          10,
+          14
+        ],
+        "alternative": "1–5kn",
+        "direction_deg_range": [
+          250,
+          280
+        ]
+      },
+      {
+        "h": "14:00",
+        "speed_kn_range": [
+          10,
+          14
+        ],
+        "alternative": "1–5kn",
+        "direction_deg_range": [
+          250,
+          280
+        ]
+      },
+      {
+        "h": "15:00",
+        "speed_kn_range": [
+          8,
+          12
+        ],
+        "alternative": "1–5kn",
+        "direction_deg_range": [
+          250,
+          280
+        ]
+      },
+      {
+        "h": "16:00",
+        "speed_kn_range": [
+          8,
+          12
+        ],
+        "alternative": "1–5kn",
+        "direction_deg_range": [
+          250,
+          280
+        ]
+      }
+    ],
+    "spread": "ECMWF/PWG1–4controICON/AROME/GFS/UKMO11–15",
+    "rotations": "SOversoO;nonmediareNEdebole"
+  },
+  "sea_state": {
+    "wave_height_m": "0.50–0.58",
+    "wave_period_s": "4.8–5",
+    "wave_direction": "199–208true"
+  },
+  "temperature": {
+    "air_c": "18–23",
+    "water_c": "20.4–20.6",
+    "water_source": "modellata",
+    "stability": "variabile,possibilestabilizzazionecentrale"
+  },
+  "tide_current": {
+    "current_expected": "non misurata"
+  },
+  "recommended_windows": {
+    "470": {
+      "from": "11:00",
+      "to": "15:00",
+      "core": "12–14"
+    },
+    "Nacra17": {
+      "from": "12:00",
+      "to": "15:00",
+      "core": "13–14:30",
+      "condition": "vento base continuo≥10–12kn,non soglia universale foil"
+    }
+  },
+  "triggers": [
+    "bandaOcontinua15–20min",
+    "base<5–6alle11:30",
+    "costa/aperto≥3kn",
+    "chopdisallineato",
+    "basi scurevirga"
+  ],
+  "bias_applied": {
+    "source": "none"
+  },
+  "sources_meta": {
+    "notes": "raw/sources/2026-11-14_predictwind_poetto_2026-11-15/source_notes.md"
+  },
+  "linked_report": "reports/2026-11-15_cagliari-poetto_66d18f7896/2026-11-15_previsione_meteo_poetto_0900.md",
+  "linked_report_html": "reports/2026-11-15_cagliari-poetto_66d18f7896/2026-11-15_previsione_meteo_poetto_0900.html",
+  "revision": "13979686d0dad5884ea84c20c4c163b0812b4c0843444925b42e058a8fde893d"
+}

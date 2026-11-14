@@ -1,7 +1,23 @@
 {
   "schema_version": "forecast_index.v1",
-  "updated_at": "2026-11-04T16:23:15+01:00",
+  "updated_at": "2026-11-14T20:24:43+01:00",
   "forecasts": [
+    {
+      "id": "2026-11-15_cagliari-poetto_66d18f7896",
+      "label": "2026-11-15 · Cagliari / Poetto · 470 / Nacra 17 · 09:00–16:00",
+      "date": "2026-11-15",
+      "venue": "Cagliari / Poetto",
+      "race_area": "Poetto centrale",
+      "forecast_center": {
+        "lat": 39.206,
+        "lon": 9.181
+      },
+      "path": "data/2026-11-15_cagliari-poetto_66d18f7896_forecast_context.json",
+      "revision": "13979686d0dad5884ea84c20c4c163b0812b4c0843444925b42e058a8fde893d",
+      "is_latest": true,
+      "issued_at": "2026-11-14T20:24:43+01:00",
+      "linked_report_html": "reports/2026-11-15_cagliari-poetto_66d18f7896/2026-11-15_previsione_meteo_poetto_0900.html"
+    },
     {
       "id": "2026-11-05_cagliari-poetto_1d50f4c0a4",
       "label": "2026-11-05 · Cagliari / Poetto · Nacra 17 · 08:00–12:30",
@@ -14,7 +30,7 @@
       },
       "path": "data/2026-11-05_cagliari-poetto_1d50f4c0a4_forecast_context.json",
       "revision": "f59f6eeb6473d084a8c7ed265be9c6a34486d45fca19dc33dfe216777d51fe67",
-      "is_latest": true,
+      "is_latest": false,
       "issued_at": "2026-11-04T16:23:15+01:00",
       "linked_report_html": "reports/2026-11-05_cagliari-poetto_1d50f4c0a4/2026-11-05_previsione_meteo_poetto_0800.html"
     },
