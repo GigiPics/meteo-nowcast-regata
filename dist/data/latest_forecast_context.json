@@ -166,9 +166,10 @@
     "source": "none"
   },
   "sources_meta": {
-    "notes": "raw/sources/2026-11-14_predictwind_poetto_2026-11-15/source_notes.md"
+    "notes": "raw/sources/2026-11-14_predictwind_poetto_2026-11-15/source_notes.md",
+    "athlete_report": "Versione atleti collegata dal report coach; stessa previsione"
   },
   "linked_report": "reports/2026-11-15_cagliari-poetto_66d18f7896/2026-11-15_previsione_meteo_poetto_0900.md",
   "linked_report_html": "reports/2026-11-15_cagliari-poetto_66d18f7896/2026-11-15_previsione_meteo_poetto_0900.html",
-  "revision": "13979686d0dad5884ea84c20c4c163b0812b4c0843444925b42e058a8fde893d"
+  "revision": "70ada2748c7f6f15c5b923c227be105c4ed4523db420996fa4fbf272b7b38cbe"
 }

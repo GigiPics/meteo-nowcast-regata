@@ -55,3 +55,6 @@ Acqua **20,4–20,6°C modellata, non misurata**. Aria18–23°C prevalente; ram
 5. Base scura, virga o salto termico/vento: possibileoutflow, non conferma del rinforzo regolare.
 
 **Decisione:**47011–15;Nacra1712–15 soltanto dopo conferma del vento base. Per entrambe,12–15 è la scelta comune più promettente, con alternativa debole ancora concreta. Nessun bias osservativo applicato.
+
+
+[Versione breve atleti](2026-11-15_previsione_meteo_poetto_0900_atleti.html)
