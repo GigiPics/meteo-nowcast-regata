@@ -1,0 +1,179 @@
+{
+  "schema_version": "forecast_context.v1",
+  "kind": "daily_forecast",
+  "event": {
+    "name": "Confronto finestre allenamento",
+    "class": "470 / Nacra 17",
+    "venue": "Cagliari / Poetto",
+    "race_area": "Poetto centrale",
+    "valid_date": "2026-11-19",
+    "start_time_local": "08:00",
+    "time_window_local": {
+      "from": "08:00",
+      "to": "16:30"
+    },
+    "forecast_center": {
+      "lat": 39.206,
+      "lon": 9.181
+    },
+    "timezone": "Europe/Rome"
+  },
+  "reliability": {
+    "overall": "media",
+    "wind": "medio-bassa calopomeridiano"
+  },
+  "wind": {
+    "central_speed_kn": "13–19inizio,11–16tardo condizionato",
+    "central_direction_deg": "230–260inizio,280–320tardo",
+    "direction_reference": "magnetic",
+    "gusts_kn": "20–29inizio,18–26tardo;alto33–38",
+    "hourly": [
+      {
+        "h": "08:00",
+        "speed_kn_range": [
+          13,
+          19
+        ],
+        "alternative": "PWG/PWE21–24alle16–17",
+        "direction_deg_range": [
+          230,
+          270
+        ]
+      },
+      {
+        "h": "09:00",
+        "speed_kn_range": [
+          13,
+          19
+        ],
+        "alternative": "PWG/PWE21–24alle16–17",
+        "direction_deg_range": [
+          230,
+          270
+        ]
+      },
+      {
+        "h": "10:00",
+        "speed_kn_range": [
+          18,
+          24
+        ],
+        "alternative": "PWG/PWE21–24alle16–17",
+        "direction_deg_range": [
+          230,
+          270
+        ]
+      },
+      {
+        "h": "11:00",
+        "speed_kn_range": [
+          18,
+          24
+        ],
+        "alternative": "PWG/PWE21–24alle16–17",
+        "direction_deg_range": [
+          230,
+          270
+        ]
+      },
+      {
+        "h": "12:00",
+        "speed_kn_range": [
+          18,
+          24
+        ],
+        "alternative": "PWG/PWE21–24alle16–17",
+        "direction_deg_range": [
+          270,
+          320
+        ]
+      },
+      {
+        "h": "13:00",
+        "speed_kn_range": [
+          18,
+          24
+        ],
+        "alternative": "PWG/PWE21–24alle16–17",
+        "direction_deg_range": [
+          270,
+          320
+        ]
+      },
+      {
+        "h": "14:00",
+        "speed_kn_range": [
+          18,
+          24
+        ],
+        "alternative": "PWG/PWE21–24alle16–17",
+        "direction_deg_range": [
+          270,
+          320
+        ]
+      },
+      {
+        "h": "15:00",
+        "speed_kn_range": [
+          11,
+          16
+        ],
+        "alternative": "PWG/PWE21–24alle16–17",
+        "direction_deg_range": [
+          270,
+          320
+        ]
+      },
+      {
+        "h": "16:00",
+        "speed_kn_range": [
+          11,
+          16
+        ],
+        "alternative": "PWG/PWE21–24alle16–17",
+        "direction_deg_range": [
+          270,
+          320
+        ]
+      }
+    ],
+    "spread": "calo non condivisoPWG/PWE",
+    "rotations": "SOversoONO/NO"
+  },
+  "sea_state": {
+    "wave_height_m": "0.76–1.04",
+    "wave_period_s": "4.5–5.8",
+    "wave_direction": "214–223true"
+  },
+  "temperature": {
+    "water_c": 20.5,
+    "water_source": "modellata",
+    "air_c": "20–23,ramofreddo16–17tardo"
+  },
+  "tide_current": {
+    "current_expected": "non misurata"
+  },
+  "recommended_window": {
+    "from": "15:30",
+    "to": "16:30",
+    "condition": "calo osservato primauscita",
+    "alternative": "08–09:30solo breve",
+    "sunset": "17:06"
+  },
+  "triggers": [
+    "base≤15–16e rafficaincalo",
+    "base>18–20ramoalto",
+    "rotazioneNOcalotermico",
+    "costa/aperto≥3",
+    "ondaresiduavento bucato"
+  ],
+  "bias_applied": {
+    "source": "none"
+  },
+  "sources_meta": {
+    "notes": "raw/sources/2026-11-18_predictwind_poetto_2026-11-19/source_notes.md"
+  },
+  "linked_report": "reports/2026-11-19_cagliari-poetto_574b9928f0/2026-11-19_previsione_meteo_poetto_0800.md",
+  "linked_report_html": "reports/2026-11-19_cagliari-poetto_574b9928f0/2026-11-19_previsione_meteo_poetto_0800.html",
+  "revision": "24f4eb39b4d42f9f66a29389f66db8ec6f01a6dff39eb8a5332544c19410ed12"
+}
