@@ -53,3 +53,6 @@ Acqua **20,5°C modellata, non misurata**. Aria20–23°C alle08,20–22 verso15
 5. **OndaSO ancora ripida e vento bucato:** vantaggio della minore intensità ridotto, soprattutto perNacra17.
 
 **Decisione finale:** preferire dopo15 per una sessione breve e verificata; se il calo non si manifesta, non forzare la scelta. Alle08 solo alternativa breve con uscita anticipata rispetto al rinforzo;11–14 è la fase meno favorevole al compromesso richiesto. Nessun bias osservativo applicato.
+
+
+[Versione breve atleti](2026-11-19_previsione_meteo_poetto_0800_atleti.html)

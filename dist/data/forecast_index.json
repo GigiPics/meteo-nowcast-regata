@@ -1,6 +1,6 @@
 {
   "schema_version": "forecast_index.v1",
-  "updated_at": "2026-11-18T19:58:38+01:00",
+  "updated_at": "2026-11-18T20:00:21+01:00",
   "forecasts": [
     {
       "id": "2026-11-19_cagliari-poetto_574b9928f0",
@@ -13,9 +13,9 @@
         "lon": 9.181
       },
       "path": "data/2026-11-19_cagliari-poetto_574b9928f0_forecast_context.json",
-      "revision": "24f4eb39b4d42f9f66a29389f66db8ec6f01a6dff39eb8a5332544c19410ed12",
+      "revision": "e3921f2736b50055d901e0cee99661f12e91bb68c987b22405619cdf6e47e10f",
       "is_latest": true,
-      "issued_at": "2026-11-18T19:58:38+01:00",
+      "issued_at": "2026-11-18T20:00:21+01:00",
       "linked_report_html": "reports/2026-11-19_cagliari-poetto_574b9928f0/2026-11-19_previsione_meteo_poetto_0800.html"
     },
     {
