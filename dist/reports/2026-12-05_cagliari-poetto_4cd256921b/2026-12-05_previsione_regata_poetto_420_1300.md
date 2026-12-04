@@ -2,26 +2,26 @@
 
 **Prima partenza13:00 CET.** Campo confermato39.206000°N,9.181000°E. Analisi12–16 per prepartenza e prove successive, termine effettivo non comunicato. Scala operativa: prove30–60 minuti, primo lato entro2NM come riferimento, non geometria ufficiale. Direzioni vento **magnetiche**. Affidabilità **media sulNO, medio-bassa sulla continuità del pomeriggio**.
 
-> **Alle13:** NO310–330°, **5–8 kn**, raffiche8–14; ramo sostenuto9–11 kn, raffiche fino17, ramo basso1–3 kn. Acqua **17,7°C modellata**, aria12–16°C, differenziale−6/−2°C circa: strato basso tendenzialmente instabile e mixing favorito, senza garanzia di vento continuo. Rischio principale: pressione che si frammenta durante la prova, non onda.
+> **Alle13:** NO310–330°, **5–8 kn**, raffiche8–14; scenario più ventoso9–11 kn, raffiche fino17, scenario più debole1–3 kn. Acqua **17,7°C modellata**, aria12–16°C, differenziale−6/−2°C circa: strato basso tendenzialmente instabile e mixing favorito, senza garanzia di vento continuo. Rischio principale: pressione che si frammenta durante la prova, non onda.
 
 ## Evoluzione utile
 
 | Ora | Scenario centrale | Raffiche | Alternativa rilevante |
 |---|---|---|---|
 | 12–13 prepartenza | NO300–330°,5–8 kn | 8–14 kn | AROME10–11, PWG6→3 |
-| 13 prima partenza | NO310–330°,5–8 kn | 8–14 kn; ramo alto17 | ICON5, ECMWF/PWE/UKMO7, AROME10; PWG3 |
-| 14–15 | NO310–330°,5–8 kn | 8–14 kn; ramo alto17 | AROME10–11; PWG1 e direzioneO→S con calma |
-| 15–16 | NO310–330°,6–8 kn | 9–13 kn; ramo alto17 | PWG1 daS/SSE, non mediare conNO; AROME10–11 |
+| 13 prima partenza | NO310–330°,5–8 kn | 8–14 kn; scenario più ventoso17 | ICON5, ECMWF/PWE/UKMO7, AROME10; PWG3 |
+| 14–15 | NO310–330°,5–8 kn | 8–14 kn; scenario più ventoso17 | AROME10–11; PWG1 e direzioneO→S con calma |
+| 15–16 | NO310–330°,6–8 kn | 9–13 kn; scenario più ventoso17 | PWG1 daS/SSE, non mediare conNO; AROME10–11 |
 
-Il nucleo dei modelli conservaNO; PWG indica collasso fino1 kn dalle14 con rotazione meridionale. La direzione a1 kn è poco robusta e non dimostra ingresso di brezzaS. AROME è il ramo sostenuto10–11 kn, non il valore centrale per tutta la flotta.
+Il nucleo dei modelli conservaNO; PWG indica collasso fino1 kn dalle14 con rotazione meridionale. La direzione a1 kn è poco robusta e non dimostra ingresso di brezzaS. AROME è il scenario più ventoso10–11 kn, non il valore centrale per tutta la flotta.
 
 ## Scenari per la regata
 
-- **Basso:**1–4 kn, campo a macchie e direzione locale variabile. Zone lucide ampie e bande isolate confermano pressione insufficiente o in esaurimento.
-- **Centrale:**NO5–8 kn, con raffiche8–14 e discontinuità da costa; la pressione può variare entro una singola prova.
-- **Alto:**NO9–11 kn, raffiche14–17, se bande continue e vento base crescono su più punti per15–20 minuti.
+- **Scenario più debole:**1–4 kn, campo a macchie e direzione locale variabile. Zone lucide ampie e bande isolate confermano pressione insufficiente o in esaurimento.
+- **Scenario principale:**NO5–8 kn, con raffiche8–14 e discontinuità da costa; la pressione può variare entro una singola prova.
+- **Scenario più ventoso:**NO9–11 kn, raffiche14–17, se bande continue e vento base crescono su più punti per15–20 minuti.
 
-Il ranking recente favorisceUKMO, seguitoAROME eICON sulla velocità; ICON è migliore mensile. Questo sostieneNO ma non consente di scartare il ramo debolePWG. Non dichiarare una rotazione persistente sulla base di una sola raffica.
+Il ranking recente favorisceUKMO, seguitoAROME eICON sulla velocità; ICON è migliore mensile. Questo sostieneNO ma non consente di scartare il scenario più debolePWG. Non dichiarare una rotazione persistente sulla base di una sola raffica.
 
 ## Campo e primo lato
 
@@ -44,9 +44,12 @@ Acqua **17,7°C modellata, non misurata**; aria12–16°C prevalente, rami fino1
 ## Cinque trigger da campo
 
 1. BandaNO continua attraverso linea e bolina per15–20 minuti: scenario centrale/alto confermato.
-2. Vento base sotto4 kn e zone lucide in espansione: ramo basso o collasso in atto.
+2. Vento base sotto4 kn e zone lucide in espansione: scenario più debole o collasso in atto.
 3. RotazioneS in quasi calma senza aumento di pressione: non trattarla come nuova brezza stabilita.
 4. Differenza costa–aperto≥3 kn: confrontare più punti, non generalizzare una sola misura.
 5. Calo termico, virga o salto improvviso di raffica: verificare influenza di nube/rovescio prima di interpretare il trend.
 
 **Valutazione:** alle13 ilNO5–8 kn è lo scenario di lavoro più rappresentativo. Per le prove successive resta concreta la perdita di continuità; nessun vantaggio di lato è dimostrato prima della ricognizione. Nessun bias osservativo applicato.
+
+
+[Versione breve atleti](2026-12-05_previsione_regata_poetto_420_1300_atleti.html)
