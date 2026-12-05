@@ -115,9 +115,10 @@
     "source": "none"
   },
   "sources_meta": {
-    "notes": "raw/sources/2026-12-05_predictwind_poetto_2026-12-06/source_notes.md"
+    "notes": "raw/sources/2026-12-05_predictwind_poetto_2026-12-06/source_notes.md",
+    "athlete_report": "Versione sintetica collegata dal briefing coach; stessa previsione"
   },
   "linked_report": "reports/2026-12-06_cagliari-poetto_31ea88125e/2026-12-06_previsione_regata_poetto_420_1100.md",
   "linked_report_html": "reports/2026-12-06_cagliari-poetto_31ea88125e/2026-12-06_previsione_regata_poetto_420_1100.html",
-  "revision": "5618b16de343d2ff3756b60c4d871ddafa99a29d5480fce38a9c0bc8a8a73b04"
+  "revision": "bd221cc77326a8a80fb87b348bf820b9641dc623e2bd617ac2c1bab55e42a69d"
 }

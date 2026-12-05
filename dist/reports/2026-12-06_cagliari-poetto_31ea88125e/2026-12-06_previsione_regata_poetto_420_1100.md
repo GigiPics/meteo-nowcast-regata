@@ -50,3 +50,6 @@ Acqua **17,6°C modellata, non misurata**; aria12–16°C prevalente, AIFS molto
 5. **Differenza costa–aperto≥3 kn o drift evidente:** campo separato, nuova verifica di linea, bolina e deriva.
 
 **Valutazione finale:** alle11NO3–6 kn è lo scenario di lavoro; la probabilità di pressione continua diminuisce nelle ore centrali. Possibile ripresa orientale tarda, con affidabilità bassa. Priorità alle misure distribuite e alla persistenza, senza aspettare automaticamente12 kn alle16. Nessun bias osservativo applicato.
+
+
+[Versione breve atleti](2026-12-06_previsione_regata_poetto_420_1100_atleti.html)

@@ -1,6 +1,6 @@
 {
   "schema_version": "forecast_index.v1",
-  "updated_at": "2026-12-05T22:28:38+01:00",
+  "updated_at": "2026-12-05T22:29:57+01:00",
   "forecasts": [
     {
       "id": "2026-12-06_cagliari-poetto_31ea88125e",
@@ -13,9 +13,9 @@
         "lon": 9.181
       },
       "path": "data/2026-12-06_cagliari-poetto_31ea88125e_forecast_context.json",
-      "revision": "5618b16de343d2ff3756b60c4d871ddafa99a29d5480fce38a9c0bc8a8a73b04",
+      "revision": "bd221cc77326a8a80fb87b348bf820b9641dc623e2bd617ac2c1bab55e42a69d",
       "is_latest": true,
-      "issued_at": "2026-12-05T22:28:38+01:00",
+      "issued_at": "2026-12-05T22:29:57+01:00",
       "linked_report_html": "reports/2026-12-06_cagliari-poetto_31ea88125e/2026-12-06_previsione_regata_poetto_420_1100.html"
     },
     {
