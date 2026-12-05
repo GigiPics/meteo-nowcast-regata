@@ -1,7 +1,23 @@
 {
   "schema_version": "forecast_index.v1",
-  "updated_at": "2026-12-04T20:13:31+01:00",
+  "updated_at": "2026-12-05T22:28:38+01:00",
   "forecasts": [
+    {
+      "id": "2026-12-06_cagliari-poetto_31ea88125e",
+      "label": "2026-12-06 · Cagliari / Poetto · 420 · 11:00–16:00",
+      "date": "2026-12-06",
+      "venue": "Cagliari / Poetto",
+      "race_area": "Poetto centrale confermato",
+      "forecast_center": {
+        "lat": 39.206,
+        "lon": 9.181
+      },
+      "path": "data/2026-12-06_cagliari-poetto_31ea88125e_forecast_context.json",
+      "revision": "5618b16de343d2ff3756b60c4d871ddafa99a29d5480fce38a9c0bc8a8a73b04",
+      "is_latest": true,
+      "issued_at": "2026-12-05T22:28:38+01:00",
+      "linked_report_html": "reports/2026-12-06_cagliari-poetto_31ea88125e/2026-12-06_previsione_regata_poetto_420_1100.html"
+    },
     {
       "id": "2026-12-05_cagliari-poetto_4cd256921b",
       "label": "2026-12-05 · Cagliari / Poetto · 420 · 12:00–16:00",
@@ -14,7 +30,7 @@
       },
       "path": "data/2026-12-05_cagliari-poetto_4cd256921b_forecast_context.json",
       "revision": "57e322d0989b40a277dd84dba34fd6c0337526606c24627c088f7842866dab2c",
-      "is_latest": true,
+      "is_latest": false,
       "issued_at": "2026-12-04T20:13:31+01:00",
       "linked_report_html": "reports/2026-12-05_cagliari-poetto_4cd256921b/2026-12-05_previsione_regata_poetto_420_1300.html"
     },

@@ -1,0 +1,123 @@
+{
+  "schema_version": "forecast_context.v1",
+  "kind": "daily_forecast",
+  "event": {
+    "name": "Regata Poetto",
+    "class": "420",
+    "venue": "Cagliari / Poetto",
+    "race_area": "Poetto centrale confermato",
+    "valid_date": "2026-12-06",
+    "start_time_local": "11:00",
+    "time_window_local": {
+      "from": "11:00",
+      "to": "16:00"
+    },
+    "forecast_center": {
+      "lat": 39.206,
+      "lon": 9.181
+    },
+    "timezone": "Europe/Rome"
+  },
+  "reliability": {
+    "overall": "medio-bassa",
+    "wind": "bassa sulrinforzopomeridiano"
+  },
+  "wind": {
+    "central_speed_kn": "3–6inizio,0–4centrali/finale",
+    "central_direction_deg": "310–330inizio;variabilefinale",
+    "direction_reference": "magnetic",
+    "gusts_kn": "5–9inizio;NEalto11–12",
+    "hourly": [
+      {
+        "h": "11:00",
+        "speed_kn_range": [
+          3,
+          6
+        ],
+        "alternative": "NEPWG5–12,oppureS–SO2–5",
+        "direction_deg_range": [
+          300,
+          330
+        ]
+      },
+      {
+        "h": "12:00",
+        "speed_kn_range": [
+          1,
+          4
+        ],
+        "alternative": "NEPWG5–12,oppureS–SO2–5",
+        "direction_deg_range": null
+      },
+      {
+        "h": "13:00",
+        "speed_kn_range": [
+          1,
+          4
+        ],
+        "alternative": "NEPWG5–12,oppureS–SO2–5",
+        "direction_deg_range": null
+      },
+      {
+        "h": "14:00",
+        "speed_kn_range": [
+          0,
+          4
+        ],
+        "alternative": "NEPWG5–12,oppureS–SO2–5",
+        "direction_deg_range": null
+      },
+      {
+        "h": "15:00",
+        "speed_kn_range": [
+          0,
+          4
+        ],
+        "alternative": "NEPWG5–12,oppureS–SO2–5",
+        "direction_deg_range": null
+      },
+      {
+        "h": "16:00",
+        "speed_kn_range": [
+          0,
+          4
+        ],
+        "alternative": "NEPWG5–12,oppureS–SO2–5",
+        "direction_deg_range": null
+      }
+    ],
+    "spread": "PWGNE12alle16controcalmaICON/AIFS eSdebolealtri",
+    "rotations": "regimi incompatibili separati"
+  },
+  "sea_state": {
+    "wave_height_m": "0.04–0.06",
+    "wave_period_s": "4–4.7",
+    "wave_direction": "132–133true",
+    "operational_note": "ampiezza molto piccola,non sovrainterpretareperiodo"
+  },
+  "temperature": {
+    "air_c": "12–16",
+    "water_c": 17.6,
+    "water_source": "modellata",
+    "stability": "mixingfavoritomagradientedebole"
+  },
+  "tide_current": {
+    "current_expected": "nonmisurata"
+  },
+  "triggers": [
+    "NOlineabolina15–20min",
+    "base<3kn",
+    "bandaNEcontinua",
+    "S–SOdebolepersistente",
+    "costaperto≥3kn"
+  ],
+  "bias_applied": {
+    "source": "none"
+  },
+  "sources_meta": {
+    "notes": "raw/sources/2026-12-05_predictwind_poetto_2026-12-06/source_notes.md"
+  },
+  "linked_report": "reports/2026-12-06_cagliari-poetto_31ea88125e/2026-12-06_previsione_regata_poetto_420_1100.md",
+  "linked_report_html": "reports/2026-12-06_cagliari-poetto_31ea88125e/2026-12-06_previsione_regata_poetto_420_1100.html",
+  "revision": "5618b16de343d2ff3756b60c4d871ddafa99a29d5480fce38a9c0bc8a8a73b04"
+}
