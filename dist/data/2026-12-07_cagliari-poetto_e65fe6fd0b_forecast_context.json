@@ -1,0 +1,171 @@
+{
+  "schema_version": "forecast_context.v1",
+  "kind": "daily_forecast",
+  "event": {
+    "name": "Allenamento Poetto",
+    "class": "Nacra 17",
+    "venue": "Cagliari / Poetto",
+    "race_area": "Poetto centrale confermato",
+    "valid_date": "2026-12-07",
+    "start_time_local": "08:30",
+    "time_window_local": {
+      "from": "08:30",
+      "to": "17:00"
+    },
+    "forecast_center": {
+      "lat": 39.206,
+      "lon": 9.181
+    },
+    "timezone": "Europe/Rome"
+  },
+  "reliability": {
+    "overall": "medio-bassa",
+    "wind": "bassa sulrinforzopomeridiano"
+  },
+  "wind": {
+    "central_speed_kn": "5–8inizio,1–6successivamente",
+    "central_direction_deg": "300–330inizio;NEoppureS–SOalternativi",
+    "direction_reference": "magnetic",
+    "gusts_kn": "7–10principale,19–21PWGtardo",
+    "hourly": [
+      {
+        "h": "08:30",
+        "speed_kn_range": [
+          5,
+          8
+        ],
+        "alternative": "NEPWG9–17,oppureS–SO2–8",
+        "direction_deg_range": [
+          300,
+          330
+        ]
+      },
+      {
+        "h": "09:00",
+        "speed_kn_range": [
+          5,
+          8
+        ],
+        "alternative": "NEPWG9–17,oppureS–SO2–8",
+        "direction_deg_range": [
+          300,
+          330
+        ]
+      },
+      {
+        "h": "10:00",
+        "speed_kn_range": [
+          5,
+          8
+        ],
+        "alternative": "NEPWG9–17,oppureS–SO2–8",
+        "direction_deg_range": [
+          300,
+          330
+        ]
+      },
+      {
+        "h": "11:00",
+        "speed_kn_range": [
+          1,
+          6
+        ],
+        "alternative": "NEPWG9–17,oppureS–SO2–8",
+        "direction_deg_range": null
+      },
+      {
+        "h": "12:00",
+        "speed_kn_range": [
+          1,
+          6
+        ],
+        "alternative": "NEPWG9–17,oppureS–SO2–8",
+        "direction_deg_range": null
+      },
+      {
+        "h": "13:00",
+        "speed_kn_range": [
+          1,
+          6
+        ],
+        "alternative": "NEPWG9–17,oppureS–SO2–8",
+        "direction_deg_range": null
+      },
+      {
+        "h": "14:00",
+        "speed_kn_range": [
+          1,
+          6
+        ],
+        "alternative": "NEPWG9–17,oppureS–SO2–8",
+        "direction_deg_range": null
+      },
+      {
+        "h": "15:00",
+        "speed_kn_range": [
+          1,
+          6
+        ],
+        "alternative": "NEPWG9–17,oppureS–SO2–8",
+        "direction_deg_range": null
+      },
+      {
+        "h": "16:00",
+        "speed_kn_range": [
+          1,
+          6
+        ],
+        "alternative": "NEPWG9–17,oppureS–SO2–8",
+        "direction_deg_range": null
+      },
+      {
+        "h": "17:00",
+        "speed_kn_range": [
+          1,
+          6
+        ],
+        "alternative": "NEPWG9–17,oppureS–SO2–8",
+        "direction_deg_range": null
+      }
+    ],
+    "spread": "PWGrinforzoNEcontrocalma/meridionalideboli",
+    "rotations": "regimi incompatibiliseparati"
+  },
+  "recommended_window": {
+    "from": "08:30",
+    "to": "10:30",
+    "status": "piùrobustaperdirezionenongaranziafoil",
+    "alternative": "pomeriggioNEsoloseconfermato",
+    "sunset": "17:00"
+  },
+  "sea_state": {
+    "wave_height_m": "0.10–0.14",
+    "wave_period_s": "4.2–4.6",
+    "wave_direction": "107–110true"
+  },
+  "temperature": {
+    "air_c": "8–16",
+    "water_c": "17.5–17.6",
+    "water_source": "modellata",
+    "stability": "mixingfavoritomagradientedebole"
+  },
+  "tide_current": {
+    "current_expected": "nonmisurata"
+  },
+  "triggers": [
+    "NOcontinuo≥6",
+    "base<4",
+    "bandaNEcontinua15–20min",
+    "S–SOdistintodaNE",
+    "costaperto≥3"
+  ],
+  "bias_applied": {
+    "source": "none"
+  },
+  "sources_meta": {
+    "notes": "raw/sources/2026-12-06_predictwind_poetto_2026-12-07/source_notes.md"
+  },
+  "linked_report": "reports/2026-12-07_cagliari-poetto_e65fe6fd0b/2026-12-07_previsione_meteo_poetto_nacra17_0830.md",
+  "linked_report_html": "reports/2026-12-07_cagliari-poetto_e65fe6fd0b/2026-12-07_previsione_meteo_poetto_nacra17_0830.html",
+  "revision": "d7989e38045ff22002319f1c9767ee39a01fbb3059d584606edf8a2edec082ed"
+}
