@@ -5,7 +5,7 @@
     "name": "Youth World Sailing — regate",
     "class": "Classi Youth World Sailing (abbinamenti non comunicati)",
     "venue": "Vilamoura / Quarteira",
-    "race_area": "Tratto fra P1NE e P2SO misurati; nessuna assegnazione automatica A/B/C",
+    "race_area": "Due campi distinti P1 e P2; nomi ufficiali non comunicati",
     "valid_date": "2026-12-14",
     "start_time_local": "14:00",
     "time_window_local": {
@@ -14,7 +14,8 @@
     },
     "forecast_center": {
       "lat": 37.060625,
-      "lon": -8.1367083333
+      "lon": -8.1367083333,
+      "source": "midpoint for geographic indexing only; not a single race area"
     },
     "timezone": "Europe/Lisbon",
     "timezone_status": "assumed_local_from_context"
@@ -185,9 +186,28 @@
   },
   "sources_meta": {
     "notes": "raw/sources/2026-12-14_predictwind_vilamoura_youth/source_notes.md",
-    "athlete_report": "Versione sintetica collegata dal briefing coach; stessi rilevamenti e scenari"
+    "athlete_report": "Versione sintetica collegata dal briefing coach; stessi rilevamenti e scenari",
+    "user_correction": "P1/P2 different race areas,not spatial sides of one course"
   },
   "linked_report": "reports/2026-12-14_vilamoura-quarteira_8e1e914cc0/2026-12-14_previsione_regata_vilamoura_youth_1400.md",
   "linked_report_html": "reports/2026-12-14_vilamoura-quarteira_8e1e914cc0/2026-12-14_previsione_regata_vilamoura_youth_1400.html",
-  "revision": "636962b272a2c22a300236c870a02eba6861ac4f67fcf8e116cedc62396ce481"
+  "race_areas": [
+    {
+      "id": "P1",
+      "center": {
+        "lat": 37.0628333333,
+        "lon": -8.12975
+      },
+      "forecast": "14–15 8–9kn150–165;15–16 7–9kn145–165;16–17 5–8kn140–165"
+    },
+    {
+      "id": "P2",
+      "center": {
+        "lat": 37.0584166667,
+        "lon": -8.1436666667
+      },
+      "forecast": "14–16 6–8kn135–155;16–17 5–7kn130–155"
+    }
+  ],
+  "revision": "26136fee3a8bbd96bcc9fe083fe78ff3806e2416d46f1f55901bbd4ae09c694e"
 }

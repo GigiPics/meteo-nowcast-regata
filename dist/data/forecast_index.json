@@ -1,21 +1,22 @@
 {
   "schema_version": "forecast_index.v1",
-  "updated_at": "2026-12-14T16:59:59+01:00",
+  "updated_at": "2026-12-14T17:01:12+01:00",
   "forecasts": [
     {
       "id": "2026-12-14_vilamoura-quarteira_8e1e914cc0",
       "label": "2026-12-14 · Vilamoura / Quarteira · Classi Youth World Sailing (abbinamenti non comunicati) · 14:00–17:00",
       "date": "2026-12-14",
       "venue": "Vilamoura / Quarteira",
-      "race_area": "Tratto fra P1NE e P2SO misurati; nessuna assegnazione automatica A/B/C",
+      "race_area": "Due campi distinti P1 e P2; nomi ufficiali non comunicati",
       "forecast_center": {
         "lat": 37.060625,
-        "lon": -8.1367083333
+        "lon": -8.1367083333,
+        "source": "midpoint for geographic indexing only; not a single race area"
       },
       "path": "data/2026-12-14_vilamoura-quarteira_8e1e914cc0_forecast_context.json",
-      "revision": "636962b272a2c22a300236c870a02eba6861ac4f67fcf8e116cedc62396ce481",
+      "revision": "26136fee3a8bbd96bcc9fe083fe78ff3806e2416d46f1f55901bbd4ae09c694e",
       "is_latest": true,
-      "issued_at": "2026-12-14T16:59:59+01:00",
+      "issued_at": "2026-12-14T17:01:12+01:00",
       "linked_report_html": "reports/2026-12-14_vilamoura-quarteira_8e1e914cc0/2026-12-14_previsione_regata_vilamoura_youth_1400.html"
     },
     {

@@ -1,38 +1,25 @@
-# Vilamoura–Quarteira — briefing atleti — 14 dicembre 2026
+# Vilamoura–Quarteira — atleti — 14 dicembre 2026
 
-**Youth World Sailing · valido dalle ultime misure delle14 fino alle17 · orari assunti locali portoghesi, WET/UTC**
+**Youth World Sailing · fino alle17 locali portoghesi assunteWET/UTC · due campi distinti**
 
-## Scenario in una frase
+## CampoP1 — nord-orientale
 
-**SE–SSE6–9 nodi fino alle15–16, possibile calo a5–8 verso le17.** Affidabilità media, medio-bassa nel finale. Le direzioni dei rilevamenti sono riportate come fornite: convenzione vera/magnetica non confermata.
+Riferimento37°03′46,2″N,8°07′47,1″W. Alle14 **8–9 nodi da155°**. Previsione14–15:8–9 kn,150–165°;15–16:7–9 kn,145–165°;16–17:5–8 kn,140–165° se il regime persiste.
 
-## Due zone da distinguere
+## CampoP2 — sud-occidentale
 
-| Punto misurato | Vento alle14 |
-|---|---|
-| **P1, nord-orientale:**37°03′46,2″N,8°07′47,1″W | **8–9 nodi da155°** |
-| **P2, sud-occidentale:**37°03′30,3″N,8°08′37,2″W | **7 nodi da140°** |
+Riferimento37°03′30,3″N,8°08′37,2″W. Alle14 **7 nodi da140°**. Previsione14–16:6–8 kn,135–155°;16–17:5–7 kn,130–155° se il regime persiste.
 
-Entrambi sono rinforzati dalle13, ma P1 resta più ventilato e15° più meridionale. **Non significa automaticamente lato favorito:** verificare geometria della bolina, propagazione delle bande e deriva. I punti non sono stati assegnati automaticamente ai campiA/B/C.
+**Non sono i due lati dello stesso campo.** P1 più forte e più meridionale non dimostra un lato favorito suP1 oP2. NomiA/B/C e classi assegnate non confermati. Direzioni dei rilievi riportate come fornite, convenzione vera/magnetica non confermata.
 
-## Pressione e primo lato
+## Tre segnali da controllare nel proprio campo
 
-Su prove30–60 minuti e primo lato entro2NM come riferimento, confrontare linea e bolina, non soltanto un punto. Una banda deve arrivare lungo il percorso. SeP2 cresce versoP1, il divario si riduce: non mantenere una scelta di lato basata su una differenza ormai scomparsa.
+1. Banda continua e vento medio crescente fra linea e bolina: scenario più ventoso locale9–10 kn, non trasferibile automaticamente all'altro campo.
+2. Base sotto5 kn e zone lucide crescenti: scenario più debole, possibile3–5 kn.
+3. Nuova bandaE–ESE persistente15–20minuti: cambio regime da confermare nel proprio campo, non solo in quello vicino.
 
-**Scenario più ventoso:**8–10 nodi continui su più zone, raffiche indicative10–12. **Scenario più debole:**3–5 nodi con buchi crescenti. Un nuovoE–ESE90–120° è un cambio da confermare con pressione persistente, non una rotazione da aspettare automaticamente.
+## Acqua e messaggio chiave
 
-## Acqua e deriva
+Onda **modellata0,34m daOSO**, periodo circa9s al riferimento medio, non risolta separatamente sui due campi. Residuo obliquo al ventoSE, corrente non misurata: verificare deriva all'interno di ogni campo. Acqua **17°C modellata**, aria15–18°C.
 
-Onda **modellata0,34m daOSO**, periodo circa9s: piccolo residuo lungo, possibile chop obliquo al ventoSE. Verificare sequenze e scie; per le classi foil conta la durata dei buchi, per le derive leggere la continuità dell'accelerazione. **Corrente non misurata:** controllare deriva, non dedurla dal solo livello di marea. Acqua **17°C modellata**, aria15–18°C.
-
-## Tre segnali decisivi
-
-1. **DifferenzaP1/P2 ancora presente su misure simultanee:** mantenere distinte le zone; se il divario si riduce, aggiornare la lettura.
-2. **Vento base sotto5 nodi su entrambi e bande più corte:** scenario più debole in corso.
-3. **Nuova bandaE–ESE persistente15–20 minuti e pressione in aumento:** nuovo regime plausibile; ricontrollare linea, bolina e deriva.
-
-## Rischio principale e messaggio chiave
-
-**Non usare il vento di un solo punto per tutto il campo.** Le misureSE–SSE hanno priorità sulla direzione del modello, senza imporre un lato favorito.
-
-**Fine regate17, tramonto indicato17:16:** il margine di luce per rientrare non è garantito; anticipare in base alla distanza dal porto.
+**Usare i rilevamenti del proprio campo; prima continuità della pressione, poi oscillazione.** Affidabilità media, medio-bassa verso17. Fine regate17 e tramonto indicato17:16: anticipare il rientro in base alla distanza dal porto.

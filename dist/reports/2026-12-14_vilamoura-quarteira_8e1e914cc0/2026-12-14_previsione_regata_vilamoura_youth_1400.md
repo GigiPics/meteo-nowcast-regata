@@ -4,26 +4,26 @@
 
 > **Scenario osservativo prioritario:** componenteSE–SSE già presente in acqua, più meridionale delle direzioni prevalenti dei modelli. PuntoNE **8–9 kn da155° alle14**; puntoSO **7 kn da140°**. Previsione14–16: **6–9 kn**, localmente9–10 nello scenario più ventoso, differenza tra punti da ricontrollare. Dopo16 possibile attenuazione5–8 kn, con incertezza sulla rotazione. Onda modellata0,34m daOSO, periodo8,6–9,2s; acqua **17,0°C modellata**. Aria15–18°C, differenziale−2/+1°C: quasi neutro o debolmente instabile nel ramo fresco.
 
-## Osservazioni: due zone, non un vento unico
+## Due campi di regata distinti — chiarimento dell'utente
 
-| Zona misurata | Coordinate | Ore13 | Ore14 |
+**P1 e P2 sono due campi diversi.** La differenza fra i rilevamenti descrive un confronto fra campi, non un gradiente misurato dentro una singola bolina. Non trasferire pressione, direzione o scelta di lato dall'uno all'altro. Nomi ufficiali e classi assegnate non comunicati: usati gli identificatoriP1/P2, senza attribuzioneA/B/C.
+
+| Campo | Coordinate | Ore13 osservate | Ore14 osservate |
 |---|---|---|---|
-| P1, nord-orientale | 37°03′46,2″N,8°07′47,1″W | 7,5 kn,160° | 8–9 kn,155° |
-| P2, sud-occidentale | 37°03′30,3″N,8°08′37,2″W | 5 kn,140°;13:25 5 kn,145° | 7 kn,140° |
+| **P1, nord-orientale** | 37°03′46,2″N,8°07′47,1″W | 7,5 kn,160° | 8–9 kn,155° |
+| **P2, sud-occidentale** | 37°03′30,3″N,8°08′37,2″W | 5 kn,140°;13:25 5 kn,145° | 7 kn,140° |
 
-I punti distano circa0,72NM. P1 è più aNE, non necessariamente il lato destro di una bolina. Alle13 differenza2,5 kn/20°; alle14 circa1–2 kn/15°. Il gradiente direzionale compare a due orari: è un indizio di differenza spaziale persistente, non prova di vento identico tra le misure o di un trend sinottico sull'intero campo. Il rinforzo interessa entrambi i punti, con riduzione del divario d'intensità.
+Distanza fra i riferimenti circa0,72NM. Alle14P1 è1–2 kn più ventilato e15° più meridionale. Questo non dimostra differenze fra i lati interni di nessuno dei due campi. Convenzione delle direzioni rilevate non confermata: riportate come fornite; screenshot modellistici magnetici.
 
-**Convenzione delle direzioni misurate non confermata:** riportate come fornite. Le direzioni PredictWind sono magnetiche; non viene applicata una correzione numerica esatta in gradi senza confermare bussola/declinazione. La differenza fra i due punti resta significativa se rilevati con strumenti e convenzioni confrontabili.
+## Previsione separata fino alle17
 
-## Evoluzione fino alle17
+| Ora locale | **CampoP1** | **CampoP2** |
+|---|---|---|
+| 14–15 | 8–9 kn,150–165° | 6–8 kn,135–150° |
+| 15–16 | 7–9 kn,145–165° | 6–8 kn,135–155° |
+| 16–17 | 5–8 kn,140–165° se persiste il regime osservato | 5–7 kn,130–155° se persiste il regime osservato |
 
-| Ora locale | ZonaP1 NE | ZonaP2 SO | Lettura da verificare |
-|---|---|---|---|
-| 14–15 | 8–9 kn, settore150–165° | 6–8 kn,135–150° | Persistenza del gradiente e rinforzo comune |
-| 15–16 | 7–9 kn,145–165° | 6–8 kn,135–155° | Pressione complessiva ancora plausibile; nessuna rotazione obbligata |
-| 16–17 | 5–8 kn,140–165° se il regime osservato persiste | 5–7 kn,130–155° se persiste | Possibile calo; differenza fra zone può ridursi o cambiare |
-
-I settori della tabella sono **inviluppi operativi ancorati alle misure**, non ore modellistiche trascritte. Le fasce si allargano rispetto alle osservazioni per rappresentare l'incertezza. Il modello non giustifica da solo lo spostamento immediato del vento misurato verso100–110°.
+Le fasce sono inviluppi operativi ancorati ai rilevamenti di ciascun campo, non una media tra campi. P1 ha mostrato rinforzo7,5→8–9 e lieve rotazione160→155;P2 ha mostrato5→7 kn con settore140–145 sostanzialmente stabile. In entrambi possibile attenuazione finale; non imporre il modello orientale a un campo solo perché confermato nell'altro.
 
 ## Scenari e correzione dei modelli
 
@@ -34,13 +34,11 @@ I settori della tabella sono **inviluppi operativi ancorati alle misure**, non o
 
 PWG/PWE descrivono6–9 kn nel pomeriggio; ECMWF1–2, UKMO4–6 eAROME5–6 mantengono lo scenario debole. Alle14 le osservazioni8–9/7 sono più vicine al gruppo ventilato. Ranking recente velocitàPWG migliore, direzioneECMWF migliore: non basta a far prevalere la direzione del modello sulla misura. **Correzione applicata: priorità locale alSE–SSE osservato e alle intensità distinte dei due punti; nessun offset unico trasferito a tutti i campi.**
 
-## Carta campi e lettura per la regata
+## Carta e lettura indipendente di ciascun campo
 
-La carta distingueA Vilamoura più aovest, B Loulé più vicino alla costa versoest, C Quarteira più al largo. È schematica e non georeferenziata: non permette di attribuire con precisione i puntiP1/P2 ai cerchi. Le conclusioni quantitative riguardano il tratto fra i due punti misurati; sugli altri campi sono da verificare.
+La carta distingueA Vilamoura, B Loulé eC Quarteira ma non è georeferenziata: non permette di assegnare con certezzaP1/P2 alle lettere. La configurazione è ora confermata come **due campi distinti**.
 
-La componenteSE–SSE arriva prevalentemente da mare lungo questa costa: la differenzaP1/P2 può dipendere da distribuzione locale della pressione, deviazione costiera o posizione rispetto alle bande. Sono ipotesi, non un effetto orografico dimostrato. MolI portuali e costa possono perturbare il vento nelle immediate vicinanze; non estendere ombre o accelerazioni a tutto il campo. Possibile separazione/convergenza tra settori, da leggere con bande e misure simultanee.
-
-Su prove30–60minuti e primo lato entro2NM come riferimento, confrontare linea e bolina. **Più pressione aNE non equivale automaticamente a lato favorito:** servono geometria della bolina, posizione linea, pressione lungo il percorso e deriva. Per classi foil la durata dei buchi può pesare più della raffica; per derive leggere verificare che la banda raggiunga davvero il primo lato.
+Per ogni campo, su prove30–60minuti e primo lato entro2NM come riferimento, confrontare separatamente estremi linea e zona di bolina. I rilevamenti disponibili sono uno per campo: non dimostrano un lato favorito interno. Con componenteSE–SSE da mare verificare propagazione delle bande e discontinuità locali, senza estendere ombre portuali o deviazioni a tutta l'area. Convergenze non localizzate con certezza.
 
 ## Mare, chop e deriva
 
@@ -56,15 +54,14 @@ Acqua **17,0°C modellata, non misurata**; aria15–18°C. Contrasto contenuto, 
 
 Tramonto indicato17:16: il limite regate17 lascia circa16 minuti alla luce solare e non rappresenta un margine di rientro garantito. Anticipare la conclusione effettiva in base alla distanza dal porto e alle eventuali attese.
 
-## Trigger per le prove residue
+## Trigger per ogni campo
 
-1. P1 resta≥1–2 kn più forte e≥10–15° più meridionale su misure simultanee: gradiente ancora attivo.
-2. P2 cresce versoP1 senza cambio settore: pressione si distribuisce, non mantenere automaticamente un vantaggio spaziale fisso.
-3. Vento base sotto5 kn su entrambi e bande più corte: scenario più debole in corso.
-4. Nuova bandaE–ESE e direzione persistente15–20minuti: scenario orientale attivo, aggiornare linea e lettura locale.
-5. Drift diverso fra zone o onda/chop disallineato: ricontrollare layline e continuità, senza usare il solo vento di un punto.
+1. Vento medio in crescita su linea e bolina dello stesso campo: scenario più ventoso locale, senza trasferirlo all'altro.
+2. Base sotto5 kn e bande più corte nel proprio campo: scenario più debole locale.
+3. Nuova bandaE–ESE persistente15–20minuti: cambio regime da confermare separatamente suP1 eP2.
+4. Drift o pressione diversi fra estremi linea e bolina: nuovo rilievo interno; il confrontoP1/P2 non lo sostituisce.
 
-**Valutazione:** fino15–16 usare le misureSE–SSE6–9 kn come riferimento; possibile calo verso17. Conservare il gradienteP1/P2 come ipotesi operativa verificata a due orari, non come scelta tattica automatica di lato.
+**Valutazione:**P1 resta previsto più ventilato e più meridionale rispettoP2 nella prima parte, ma ogni campo richiede conferma autonoma. Nessuna scelta di lato ricavata dalla differenza fra i due.
 
 
 [Versione breve atleti](2026-12-14_previsione_regata_vilamoura_youth_1400_atleti.html)
