@@ -65,3 +65,6 @@ Tramonto indicato17:16: il limite regate17 lascia circa16 minuti alla luce solar
 5. Drift diverso fra zone o onda/chop disallineato: ricontrollare layline e continuità, senza usare il solo vento di un punto.
 
 **Valutazione:** fino15–16 usare le misureSE–SSE6–9 kn come riferimento; possibile calo verso17. Conservare il gradienteP1/P2 come ipotesi operativa verificata a due orari, non come scelta tattica automatica di lato.
+
+
+[Versione breve atleti](2026-12-14_previsione_regata_vilamoura_youth_1400_atleti.html)

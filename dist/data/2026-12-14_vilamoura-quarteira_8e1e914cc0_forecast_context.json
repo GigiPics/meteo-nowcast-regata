@@ -184,9 +184,10 @@
     "direction_convention": "unconfirmed"
   },
   "sources_meta": {
-    "notes": "raw/sources/2026-12-14_predictwind_vilamoura_youth/source_notes.md"
+    "notes": "raw/sources/2026-12-14_predictwind_vilamoura_youth/source_notes.md",
+    "athlete_report": "Versione sintetica collegata dal briefing coach; stessi rilevamenti e scenari"
   },
   "linked_report": "reports/2026-12-14_vilamoura-quarteira_8e1e914cc0/2026-12-14_previsione_regata_vilamoura_youth_1400.md",
   "linked_report_html": "reports/2026-12-14_vilamoura-quarteira_8e1e914cc0/2026-12-14_previsione_regata_vilamoura_youth_1400.html",
-  "revision": "9e42dd9228299b1976c381b448d8a6f7d7caf04fa6209952720980fdad720dd0"
+  "revision": "636962b272a2c22a300236c870a02eba6861ac4f67fcf8e116cedc62396ce481"
 }
