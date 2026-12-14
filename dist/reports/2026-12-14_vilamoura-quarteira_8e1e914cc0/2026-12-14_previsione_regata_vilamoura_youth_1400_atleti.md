@@ -2,15 +2,15 @@
 
 **Youth World Sailing · fino alle17 locali portoghesi assunteWET/UTC · due campi distinti**
 
-## CampoP1 — nord-orientale
+## CampoB — Loulé — nord-orientale
 
 Riferimento37°03′46,2″N,8°07′47,1″W. Alle14 **8–9 nodi da155°**. Previsione14–15:8–9 kn,150–165°;15–16:7–9 kn,145–165°;16–17:5–8 kn,140–165° se il regime persiste.
 
-## CampoP2 — sud-occidentale
+## CampoA — Vilamoura — sud-occidentale
 
 Riferimento37°03′30,3″N,8°08′37,2″W. Alle14 **7 nodi da140°**. Previsione14–16:6–8 kn,135–155°;16–17:5–7 kn,130–155° se il regime persiste.
 
-**Non sono i due lati dello stesso campo.** P1 più forte e più meridionale non dimostra un lato favorito suP1 oP2. NomiA/B/C e classi assegnate non confermati. Direzioni dei rilievi riportate come fornite, convenzione vera/magnetica non confermata.
+**Non sono i due lati dello stesso campo.** B — Loulé più forte e più meridionale non dimostra un lato favorito suB — Loulé oA — Vilamoura. Nomi associati alla carta: B Loulé e A Vilamoura; classi assegnate non comunicate. Direzioni dei rilievi riportate come fornite, convenzione vera/magnetica non confermata.
 
 ## Tre segnali da controllare nel proprio campo
 
