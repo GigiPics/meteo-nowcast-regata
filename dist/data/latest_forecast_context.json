@@ -192,7 +192,8 @@
       "P1": "B — Loulé",
       "P2": "A — Vilamoura",
       "C": "Quarteira, no observations supplied"
-    }
+    },
+    "editorial_update": "Eliminate note esplicative su punti/lati e associazioni; mantenuti nomi campi e dati"
   },
   "linked_report": "reports/2026-12-14_vilamoura-quarteira_8e1e914cc0/2026-12-14_previsione_regata_vilamoura_youth_1400.md",
   "linked_report_html": "reports/2026-12-14_vilamoura-quarteira_8e1e914cc0/2026-12-14_previsione_regata_vilamoura_youth_1400.html",
@@ -218,5 +219,5 @@
       "map_assignment": "coordinate position plus schematic race areas; boundaries not verified"
     }
   ],
-  "revision": "ef2317dad35a5567d551d7c0b1835d1034cef67bb97f54ce2b7c63cc138ffec5"
+  "revision": "8d26bd23011fcd6e9ada306e3cafede94d5ba97d18e910e10c2c7ae4683b361a"
 }

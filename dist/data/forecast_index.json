@@ -1,6 +1,6 @@
 {
   "schema_version": "forecast_index.v1",
-  "updated_at": "2026-12-14T17:05:24+01:00",
+  "updated_at": "2026-12-14T17:09:04+01:00",
   "forecasts": [
     {
       "id": "2026-12-14_vilamoura-quarteira_8e1e914cc0",
@@ -14,9 +14,9 @@
         "source": "midpoint for geographic indexing only; not a single race area"
       },
       "path": "data/2026-12-14_vilamoura-quarteira_8e1e914cc0_forecast_context.json",
-      "revision": "ef2317dad35a5567d551d7c0b1835d1034cef67bb97f54ce2b7c63cc138ffec5",
+      "revision": "8d26bd23011fcd6e9ada306e3cafede94d5ba97d18e910e10c2c7ae4683b361a",
       "is_latest": true,
-      "issued_at": "2026-12-14T17:05:24+01:00",
+      "issued_at": "2026-12-14T17:09:04+01:00",
       "linked_report_html": "reports/2026-12-14_vilamoura-quarteira_8e1e914cc0/2026-12-14_previsione_regata_vilamoura_youth_1400.html"
     },
     {

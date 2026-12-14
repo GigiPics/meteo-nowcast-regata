@@ -1,19 +1,19 @@
 # Vilamoura–Quarteira — Youth World Sailing — 14 dicembre 2026
 
-**Aggiornamento operativo dai rilevamenti delle14 fino alle17.** Orari assunti locali portoghesi **WET/UTC**, non ora italiana. Classi youth indicate dall'utente, abbinamenti classe/campo non comunicati. CartaA Vilamoura, B Loulé, C Quarteira: associazione operativa B — Loulé=B Loulé, A — Vilamoura=A Vilamoura. Affidabilità **media fino alle15:30, medio-bassa nel finale**.
+**Aggiornamento operativo dai rilevamenti delle14 fino alle17.** Orari assunti locali portoghesi **WET/UTC**, non ora italiana. Classi Youth World Sailing. Campi **A — Vilamoura** e **B — Loulé**. Affidabilità **media fino alle15:30, medio-bassa nel finale**.
 
 > **Scenario osservativo prioritario:** componenteSE–SSE già presente in acqua, più meridionale delle direzioni prevalenti dei modelli. PuntoNE **8–9 kn da155° alle14**; puntoSO **7 kn da140°**. Previsione14–16: **6–9 kn**, localmente9–10 nello scenario più ventoso, differenza tra punti da ricontrollare. Dopo16 possibile attenuazione5–8 kn, con incertezza sulla rotazione. Onda modellata0,34m daOSO, periodo8,6–9,2s; acqua **17,0°C modellata**. Aria15–18°C, differenziale−2/+1°C: quasi neutro o debolmente instabile nel ramo fresco.
 
-## Due campi di regata distinti — chiarimento dell'utente
+## Rilevamenti sui campi
 
-Campi associati alla carta: **B — Loulé (ex B — Loulé)** e **A — Vilamoura (ex A — Vilamoura)**. Classi assegnate ai campi non comunicate.
+**B — Loulé** e **A — Vilamoura**.
 
 | Campo | Coordinate | Ore13 osservate | Ore14 osservate |
 |---|---|---|---|
 | **B — Loulé, nord-orientale** | 37°03′46,2″N,8°07′47,1″W | 7,5 kn,160° | 8–9 kn,155° |
 | **A — Vilamoura, sud-occidentale** | 37°03′30,3″N,8°08′37,2″W | 5 kn,140°;13:25 5 kn,145° | 7 kn,140° |
 
-Distanza fra i riferimenti circa0,72NM. Alle14B — Loulé è1–2 kn più ventilato e15° più meridionale. Questo non dimostra differenze fra i lati interni di nessuno dei due campi. Convenzione delle direzioni rilevate non confermata: riportate come fornite; screenshot modellistici magnetici.
+Distanza fra i riferimenti circa0,72NM. Alle14B — Loulé è1–2 kn più ventilato e15° più meridionale. Convenzione delle direzioni rilevate non confermata: riportate come fornite; screenshot modellistici magnetici.
 
 ## Previsione separata fino alle17
 
@@ -36,9 +36,9 @@ PWG/PWE descrivono6–9 kn nel pomeriggio; ECMWF1–2, UKMO4–6 eAROME5–6 man
 
 ## Carta e lettura indipendente di ciascun campo
 
-La carta distingue **A — Vilamoura**, **B — Loulé**, **C — Quarteira**. Coordinate e posizione relativa associano B — Loulé al campo B Loulé, più aNE, e A — Vilamoura al campo A Vilamoura, più aSO. C Quarteira è più al largo. Carta schematica: associazione operativa, non delimitazione georeferenziata ufficiale.
+La carta riporta **A — Vilamoura**, **B — Loulé** e **C — Quarteira**. Il briefing riguarda Vilamoura e Loulé.
 
-Per ogni campo, su prove30–60minuti e primo lato entro2NM come riferimento, confrontare separatamente estremi linea e zona di bolina. I rilevamenti disponibili sono uno per campo: non dimostrano un lato favorito interno. Con componenteSE–SSE da mare verificare propagazione delle bande e discontinuità locali, senza estendere ombre portuali o deviazioni a tutta l'area. Convergenze non localizzate con certezza.
+Per ogni campo, su prove30–60minuti e primo lato entro2NM come riferimento, confrontare separatamente estremi linea e zona di bolina. Con componenteSE–SSE da mare verificare propagazione delle bande e discontinuità locali, senza estendere ombre portuali o deviazioni a tutta l'area. Convergenze non localizzate con certezza.
 
 ## Mare, chop e deriva
 
@@ -61,7 +61,7 @@ Tramonto indicato17:16: il limite regate17 lascia circa16 minuti alla luce solar
 3. Nuova bandaE–ESE persistente15–20minuti: cambio regime da confermare separatamente suB — Loulé eA — Vilamoura.
 4. Drift o pressione diversi fra estremi linea e bolina: nuovo rilievo interno; il confrontoB — Loulé/A — Vilamoura non lo sostituisce.
 
-**Valutazione:**B — Loulé resta previsto più ventilato e più meridionale rispettoA — Vilamoura nella prima parte, ma ogni campo richiede conferma autonoma. Nessuna scelta di lato ricavata dalla differenza fra i due.
+**Valutazione:**B — Loulé resta previsto più ventilato e più meridionale rispettoA — Vilamoura nella prima parte, ma ogni campo richiede conferma autonoma.
 
 
 [Versione breve atleti](2026-12-14_previsione_regata_vilamoura_youth_1400_atleti.html)
