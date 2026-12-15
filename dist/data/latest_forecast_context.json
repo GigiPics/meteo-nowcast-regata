@@ -206,9 +206,9 @@
   },
   "event": {
     "name": "Youth Sailing World Championships 2026",
-    "class": "420 e ILCA 6",
+    "class": "29er e Nacra 15",
     "venue": "Vilamoura / Quarteira",
-    "race_area": "A — Vilamoura",
+    "race_area": "B — Loulé",
     "valid_date": "2026-12-16",
     "start_time_local": "11:00",
     "time_window_local": {
@@ -217,15 +217,15 @@
     },
     "timezone": "Europe/Lisbon",
     "forecast_center": {
-      "lat": 37.0584167,
-      "lon": -8.1436667,
+      "lat": 37.0628333,
+      "lon": -8.12975,
       "source": "user field reference14Dec; return to14Dec layout explicitly confirmed for16Dec",
       "precision": "field reference point, not surveyed boundary"
     },
-    "warning_schedule": "420 M/Mixed 11:00; ILCA 6 M 11:07; ILCA 6 F 11:14; 420 F 13:00. Due prove per flotta."
+    "warning_schedule": "29er M/Mixed 11:00; Nacra 15 11:07; 29er F 13:00. Tre prove per flotta."
   },
-  "linked_report": "reports/2026-12-16_vilamoura-quarteira_e57d2f4c0e/2026-12-16_a_vilamoura.md",
-  "linked_report_html": "reports/2026-12-16_vilamoura-quarteira_e57d2f4c0e/2026-12-16_a_vilamoura.html",
+  "linked_report": "reports/2026-12-16_vilamoura-quarteira_25a938f3c8/2026-12-16_b_loule.md",
+  "linked_report_html": "reports/2026-12-16_vilamoura-quarteira_25a938f3c8/2026-12-16_b_loule.html",
   "status": "definitive",
-  "revision": "3501f3ae0356b9be26fbe86a753f7abfa884283501d62ef86fd8ed7f9fc30563"
+  "revision": "f81d6d30e1d0d286c15a9904633a17844fecff30ce36d09e641870c8c8763797"
 }

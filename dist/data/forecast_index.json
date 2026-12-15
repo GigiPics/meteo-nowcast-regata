@@ -1,25 +1,7 @@
 {
   "schema_version": "forecast_index.v1",
-  "updated_at": "2026-12-15T20:48:07+01:00",
+  "updated_at": "2026-12-15T20:48:43+01:00",
   "forecasts": [
-    {
-      "id": "2026-12-16_vilamoura-quarteira_e57d2f4c0e",
-      "label": "2026-12-16 · Vilamoura / Quarteira · 420 e ILCA 6 · 11:00–17:00",
-      "date": "2026-12-16",
-      "venue": "Vilamoura / Quarteira",
-      "race_area": "A — Vilamoura",
-      "forecast_center": {
-        "lat": 37.0584167,
-        "lon": -8.1436667,
-        "source": "user field reference14Dec; return to14Dec layout explicitly confirmed for16Dec",
-        "precision": "field reference point, not surveyed boundary"
-      },
-      "path": "data/2026-12-16_vilamoura-quarteira_e57d2f4c0e_forecast_context.json",
-      "revision": "3501f3ae0356b9be26fbe86a753f7abfa884283501d62ef86fd8ed7f9fc30563",
-      "is_latest": true,
-      "issued_at": "2026-12-15T20:47:39+01:00",
-      "linked_report_html": "reports/2026-12-16_vilamoura-quarteira_e57d2f4c0e/2026-12-16_a_vilamoura.html"
-    },
     {
       "id": "2026-12-16_vilamoura-quarteira_25a938f3c8",
       "label": "2026-12-16 · Vilamoura / Quarteira · 29er e Nacra 15 · 11:00–17:00",
@@ -34,9 +16,27 @@
       },
       "path": "data/2026-12-16_vilamoura-quarteira_25a938f3c8_forecast_context.json",
       "revision": "f81d6d30e1d0d286c15a9904633a17844fecff30ce36d09e641870c8c8763797",
-      "is_latest": false,
+      "is_latest": true,
       "issued_at": "2026-12-15T20:47:40+01:00",
       "linked_report_html": "reports/2026-12-16_vilamoura-quarteira_25a938f3c8/2026-12-16_b_loule.html"
+    },
+    {
+      "id": "2026-12-16_vilamoura-quarteira_e57d2f4c0e",
+      "label": "2026-12-16 · Vilamoura / Quarteira · 420 e ILCA 6 · 11:00–17:00",
+      "date": "2026-12-16",
+      "venue": "Vilamoura / Quarteira",
+      "race_area": "A — Vilamoura",
+      "forecast_center": {
+        "lat": 37.0584167,
+        "lon": -8.1436667,
+        "source": "user field reference14Dec; return to14Dec layout explicitly confirmed for16Dec",
+        "precision": "field reference point, not surveyed boundary"
+      },
+      "path": "data/2026-12-16_vilamoura-quarteira_e57d2f4c0e_forecast_context.json",
+      "revision": "3501f3ae0356b9be26fbe86a753f7abfa884283501d62ef86fd8ed7f9fc30563",
+      "is_latest": false,
+      "issued_at": "2026-12-15T20:47:39+01:00",
+      "linked_report_html": "reports/2026-12-16_vilamoura-quarteira_e57d2f4c0e/2026-12-16_a_vilamoura.html"
     },
     {
       "id": "2026-12-14_vilamoura-quarteira_8e1e914cc0",
