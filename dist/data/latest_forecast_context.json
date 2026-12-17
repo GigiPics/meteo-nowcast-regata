@@ -5,7 +5,7 @@
   "event": {
     "name": "Youth Sailing World Championships 2026",
     "venue": "Vilamoura / Quarteira",
-    "race_area": "A — Vilamoura",
+    "race_area": "B — Loulé",
     "valid_date": "2026-12-17",
     "start_time_local": "12:00",
     "time_window_local": {
@@ -14,17 +14,17 @@
     },
     "timezone": "Europe/Lisbon",
     "forecast_center": {
-      "lat": 37.0584167,
-      "lon": -8.1436667,
+      "lat": 37.0628333,
+      "lon": -8.12975,
       "source": "Riferimento campo 14 dicembre confermato nel progetto"
     },
     "estimated_starts": [
-      "420 F 12:04 · ILCA 6 M 12:11 · ILCA 6 F 12:18",
-      "420 M/Misto 14:04"
+      "29er F 12:04 · Nacra 15 misto 12:11",
+      "29er M/Misto 14:04"
     ],
-    "class": "420 e ILCA 6"
+    "class": "29er e Nacra 15"
   },
-  "scenario": "Con W, confrontare la pressione da ponente all’altezza della boa di bolina con quella al centro linea. Se il lato mare resta scuro per tutta la risalita, offre più continuità per superare l’onda. Con WNW, il lato terra può ricevere per primo un destro breve e poi scaricarsi. Per il 420 conta la pressione dopo il salto, soprattutto se la boa di bolina resta in acqua chiara.",
+  "scenario": "A est della marina, verificare se le strisce in arrivo da W superano il settore dei moli e raggiungono il centro. Per 29er e Nacra il rischio è perdere velocità nel buco subito dietro la raffica. Con 290–300° il flusso può passare sulla fascia edificata. Se la destra di bolina, verso terra, alterna raffiche e salti scarichi, cercare continuità al centro o verso il largo. Un destro che arriva anche in boa con pressione cambia la lettura.",
   "reliability": {
     "overall": "media",
     "direction_trend": "medio-alta",
@@ -167,7 +167,7 @@
     ],
     "swell_from": "W",
     "chop_from": "W–NW",
-    "local": "Davanti alla marina, verificare se il chop cambia angolo tra il centro e il lato porto. Con vento più a NW aumenta la componente trasversale rispetto all’onda."
+    "local": "Il mare può apparire più piatto verso terra anche quando manca vento. Confrontare velocità e deriva ai due estremi della linea prima di attribuire il vantaggio al chop ridotto."
   },
   "temperature": {
     "air_c": [
@@ -207,7 +207,7 @@
     "models": "PWG PWE PWAi ECMWF ICON UKMO GFS AROME AIFS",
     "marine": "marine.json"
   },
-  "linked_report": "reports/2026-12-17_vilamoura-quarteira_18f56d5290/2026-12-17_a_vilamoura.md",
-  "linked_report_html": "reports/2026-12-17_vilamoura-quarteira_18f56d5290/2026-12-17_a_vilamoura.html",
-  "revision": "e7a1d81925c91ed5966f4ae05b9d8c76226cf7577814e1000c1c8956f4b1681f"
+  "linked_report": "reports/2026-12-17_vilamoura-quarteira_93c9cee522/2026-12-17_b_loule.md",
+  "linked_report_html": "reports/2026-12-17_vilamoura-quarteira_93c9cee522/2026-12-17_b_loule.html",
+  "revision": "8b7f11fe8ad129125e2a7e338e8d6d60db9d70a8448ac4b790343fbccf81fe04"
 }
