@@ -1,0 +1,213 @@
+{
+  "schema_version": "forecast_context.v1",
+  "kind": "daily_forecast",
+  "status": "definitive",
+  "event": {
+    "name": "Youth Sailing World Championships 2026",
+    "venue": "Vilamoura / Quarteira",
+    "race_area": "A — Vilamoura",
+    "valid_date": "2026-12-17",
+    "start_time_local": "12:00",
+    "time_window_local": {
+      "from": "12:00",
+      "to": "17:00"
+    },
+    "timezone": "Europe/Lisbon",
+    "forecast_center": {
+      "lat": 37.0584167,
+      "lon": -8.1436667,
+      "source": "Riferimento campo 14 dicembre confermato nel progetto"
+    },
+    "estimated_starts": [
+      "420 F 12:04 · ILCA 6 M 12:11 · ILCA 6 F 12:18",
+      "420 M/Misto 14:04"
+    ],
+    "class": "420 e ILCA 6"
+  },
+  "scenario": "Con W, confrontare la pressione da ponente all’altezza della boa di bolina con quella al centro linea. Se il lato mare resta scuro per tutta la risalita, offre più continuità per superare l’onda. Con WNW, il lato terra può ricevere per primo un destro breve e poi scaricarsi. Per il 420 conta la pressione dopo il salto, soprattutto se la boa di bolina resta in acqua chiara.",
+  "reliability": {
+    "overall": "media",
+    "direction_trend": "medio-alta",
+    "timing": "medio-bassa"
+  },
+  "wind": {
+    "central_speed_kn": "6–9 / 9–12",
+    "central_direction_deg": "270–290 / 280–300",
+    "direction_reference": "magnetic",
+    "gusts_kn": "11–15 / 14–17",
+    "hourly": [
+      {
+        "h": "11:00",
+        "direction_deg_range": [
+          270,
+          295
+        ],
+        "speed_kn_range": [
+          5,
+          8
+        ],
+        "gust_kn_range": [
+          9,
+          13
+        ],
+        "trend": "Zone lucide possibili sotto costa"
+      },
+      {
+        "h": "12:00",
+        "direction_deg_range": [
+          270,
+          290
+        ],
+        "speed_kn_range": [
+          6,
+          9
+        ],
+        "gust_kn_range": [
+          11,
+          15
+        ],
+        "trend": "Buchi a 4–5 kn tra le strisce"
+      },
+      {
+        "h": "13:00",
+        "direction_deg_range": [
+          275,
+          295
+        ],
+        "speed_kn_range": [
+          8,
+          11
+        ],
+        "gust_kn_range": [
+          13,
+          16
+        ],
+        "trend": "Rinforzo possibile a partire da W"
+      },
+      {
+        "h": "14:00",
+        "direction_deg_range": [
+          280,
+          300
+        ],
+        "speed_kn_range": [
+          9,
+          12
+        ],
+        "gust_kn_range": [
+          14,
+          17
+        ],
+        "trend": "Più componente da terra"
+      },
+      {
+        "h": "15:00",
+        "direction_deg_range": [
+          280,
+          300
+        ],
+        "speed_kn_range": [
+          9,
+          12
+        ],
+        "gust_kn_range": [
+          14,
+          17
+        ],
+        "trend": "Possibili punte a 18 kn"
+      },
+      {
+        "h": "16:00",
+        "direction_deg_range": [
+          285,
+          305
+        ],
+        "speed_kn_range": [
+          9,
+          12
+        ],
+        "gust_kn_range": [
+          13,
+          17
+        ],
+        "trend": "Controllare la tenuta sulla costa"
+      },
+      {
+        "h": "17:00",
+        "direction_deg_range": [
+          285,
+          305
+        ],
+        "speed_kn_range": [
+          8,
+          11
+        ],
+        "gust_kn_range": [
+          12,
+          16
+        ],
+        "trend": "Possibile calo locale a 5–7 kn"
+      }
+    ],
+    "alternative_weaker": "5–8 kn",
+    "alternative_stronger": "13–16 kn",
+    "spread_kn_14": [
+      6,
+      15
+    ]
+  },
+  "sea_state": {
+    "wave_height_m": [
+      0.9,
+      1
+    ],
+    "wave_period_s": [
+      7,
+      8
+    ],
+    "swell_from": "W",
+    "chop_from": "W–NW",
+    "local": "Davanti alla marina, verificare se il chop cambia angolo tra il centro e il lato porto. Con vento più a NW aumenta la componente trasversale rispetto all’onda."
+  },
+  "temperature": {
+    "air_c": [
+      13,
+      16
+    ],
+    "water_c": 16.9,
+    "water_status": "modelled",
+    "air_minus_water_c": [
+      -4,
+      -1
+    ]
+  },
+  "tide_current": {
+    "low": {
+      "time": "14:14",
+      "height_m": 1.3
+    },
+    "forecast_current": "Marea in calo da 1,7 m alle 12 alla bassa delle 14:14 (1,3 m), poi risalita verso 1,8 m alle 17. Possibile deriva superficiale verso E–ESE. Corrente da misurare ai due estremi della linea prima e dopo la bassa, senza presumere l’inversione alle 14:14."
+  },
+  "weather": {
+    "pressure_hpa": [
+      1021,
+      1019
+    ],
+    "rain": "Pressione in calo da 1021 a 1019 hPa entro le 15, poi stabile. Cielo coperto, possibile pioviggine isolata. Bassa probabilità di temporali. Con base scura, virga e calo di visibilità, attendersi un salto locale e ricontrollare il vento oltre la precipitazione."
+  },
+  "triggers": [
+    "Se dopo le 13 restano zone lucide estese e medie sotto 8 kn, prevale lo scenario debole di 5–8 kn.",
+    "Bande continue da W su linea e bolina, con media oltre 12 kn per 15–20 minuti, confermano lo scenario alto di 13–16 kn con punte a 18.",
+    "Un destro a 295–305° diventa tendenza se persiste 15–20 minuti anche al centro. Se sparisce a fine raffica resta un’oscillazione.",
+    "Con almeno 3 kn di differenza persistente tra costa e largo, valutare separatamente i due lati."
+  ],
+  "bias_applied": "Rinforzo forte condizionato alla continuità della pressione. Nessun offset fisso.",
+  "sources_meta": {
+    "notes": "raw/sources/2026-12-17_predictwind_vilamoura_2026-12-17/source_notes.md",
+    "models": "PWG PWE PWAi ECMWF ICON UKMO GFS AROME AIFS",
+    "marine": "marine.json"
+  },
+  "linked_report": "reports/2026-12-17_vilamoura-quarteira_18f56d5290/2026-12-17_a_vilamoura.md",
+  "linked_report_html": "reports/2026-12-17_vilamoura-quarteira_18f56d5290/2026-12-17_a_vilamoura.html",
+  "revision": "e7a1d81925c91ed5966f4ae05b9d8c76226cf7577814e1000c1c8956f4b1681f"
+}
