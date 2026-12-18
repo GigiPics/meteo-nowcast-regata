@@ -1,7 +1,24 @@
 {
   "schema_version": "forecast_index.v1",
-  "updated_at": "2026-12-18T09:30:20+01:00",
+  "updated_at": "2026-12-18T09:30:55+01:00",
   "forecasts": [
+    {
+      "id": "2026-12-18_vilamoura-quarteira_64ae2786fc",
+      "label": "2026-12-18 · Vilamoura / Quarteira · 29er e Nacra 15 · 10:30–17:00",
+      "date": "2026-12-18",
+      "venue": "Vilamoura / Quarteira",
+      "race_area": "B — Loulé",
+      "forecast_center": {
+        "lat": 37.0628333,
+        "lon": -8.12975,
+        "source": "Riferimento campo 14 dicembre confermato nel progetto"
+      },
+      "path": "data/2026-12-18_vilamoura-quarteira_64ae2786fc_forecast_context.json",
+      "revision": "04efc9f442b4f2ccb577f7b88fedd262292eb3f060a68eb43f6bb55dbefcca38",
+      "is_latest": true,
+      "issued_at": "2026-12-18T09:30:55+01:00",
+      "linked_report_html": "reports/2026-12-18_vilamoura-quarteira_64ae2786fc/2026-12-18_b_loule.html"
+    },
     {
       "id": "2026-12-18_vilamoura-quarteira_8a42cd2d61",
       "label": "2026-12-18 · Vilamoura / Quarteira · 420 e ILCA 6 · 10:30–17:00",
@@ -15,7 +32,7 @@
       },
       "path": "data/2026-12-18_vilamoura-quarteira_8a42cd2d61_forecast_context.json",
       "revision": "8bbdace208ab69ec6e204cd5f6202773facbfa190508e9b92a0ea5732af9cf17",
-      "is_latest": true,
+      "is_latest": false,
       "issued_at": "2026-12-18T09:30:20+01:00",
       "linked_report_html": "reports/2026-12-18_vilamoura-quarteira_8a42cd2d61/2026-12-18_a_vilamoura.html"
     },

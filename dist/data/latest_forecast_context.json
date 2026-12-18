@@ -5,7 +5,7 @@
   "event": {
     "name": "Youth Sailing World Championships 2026",
     "venue": "Vilamoura / Quarteira",
-    "race_area": "A — Vilamoura",
+    "race_area": "B — Loulé",
     "valid_date": "2026-12-18",
     "start_time_local": "10:30",
     "time_window_local": {
@@ -14,45 +14,38 @@
     },
     "timezone": "Europe/Lisbon",
     "forecast_center": {
-      "lat": 37.0584167,
-      "lon": -8.1436667,
+      "lat": 37.0628333,
+      "lon": -8.12975,
       "source": "Riferimento campo 14 dicembre confermato nel progetto"
     },
     "estimated_starts": [
-      "420 F 10:34",
-      "ILCA 6 M 10:41",
-      "ILCA 6 F 10:48",
-      "420 M/Misto 13:04"
+      "29er F 10:34",
+      "Nacra 15 misto 10:41",
+      "29er M/Misto 13:04"
     ],
-    "class": "420 e ILCA 6",
+    "class": "29er e Nacra 15",
     "schedule": [
       {
-        "fleet": "420 F",
+        "fleet": "29er F",
         "warning": "10:30",
         "estimated_start": "10:34",
+        "races": 4
+      },
+      {
+        "fleet": "Nacra 15 misto",
+        "warning": "10:37",
+        "estimated_start": "10:41",
         "races": 3
       },
       {
-        "fleet": "ILCA 6 M",
-        "warning": "10:37",
-        "estimated_start": "10:41",
-        "races": 2
-      },
-      {
-        "fleet": "ILCA 6 F",
-        "warning": "10:44",
-        "estimated_start": "10:48",
-        "races": 2
-      },
-      {
-        "fleet": "420 M/Misto",
+        "fleet": "29er M/Misto",
         "warning": "13:00",
         "estimated_start": "13:04",
-        "races": 2
+        "races": 3
       }
     ]
   },
-  "scenario": "WSW con rovesci. Dal primo pomeriggio probabile rotazione verso W e calo graduale. Il WNW resta uno scenario secondario. Con il WSW il lato aperto riceve bene le bande, ma anche l’onda corta. Per 420 e ILCA confrontare la velocità nelle serie di onde prima di scegliere la sinistra per la sola raffica. Per il 420 la destra verso terra diventa interessante se il destro arriva fino alla boa con pressione. Se il mare si appiattisce a destra e il vento cala, il centro offre più continuità.",
+  "scenario": "WSW con rovesci. Dal primo pomeriggio probabile rotazione verso W e calo graduale. Il WNW resta uno scenario secondario. Con 240–260° confrontare centro e sinistra verso il largo. Sul 29er conta la banda che prosegue fino in boa. Sul Nacra verificare se resta pressione oltre la cresta, soprattutto in uscita dalla manovra. Per il 29er distinguere il massimo destro nella raffica dal vento che rimane dietro. Se a destra verso costa si alternano acqua lucida e raffiche, meglio la banda continua al centro. Rivalutare la destra se la rotazione tiene anche in boa.",
   "reliability": {
     "overall": "media",
     "timing": "medio-bassa",
@@ -251,7 +244,7 @@
     "models": "PWG PWE PWAi ECMWF ICON UKMO GFS AROME AIFS",
     "marine": "marine.json"
   },
-  "linked_report": "reports/2026-12-18_vilamoura-quarteira_8a42cd2d61/2026-12-18_a_vilamoura.md",
-  "linked_report_html": "reports/2026-12-18_vilamoura-quarteira_8a42cd2d61/2026-12-18_a_vilamoura.html",
-  "revision": "8bbdace208ab69ec6e204cd5f6202773facbfa190508e9b92a0ea5732af9cf17"
+  "linked_report": "reports/2026-12-18_vilamoura-quarteira_64ae2786fc/2026-12-18_b_loule.md",
+  "linked_report_html": "reports/2026-12-18_vilamoura-quarteira_64ae2786fc/2026-12-18_b_loule.html",
+  "revision": "04efc9f442b4f2ccb577f7b88fedd262292eb3f060a68eb43f6bb55dbefcca38"
 }
