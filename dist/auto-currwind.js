@@ -1,4 +1,5 @@
 // Automatic observations and compact controls. Loaded after the application state.
+let fieldRefreshTimer;
 let measuresDate = todayISO();
 let measuresState = {kind:'idle', message:'Fissa il centro campo', stats:null, checkedAt:null};
 let measuresRequest = null, measuresTimer = null, measuresGeneration = 0, measuresContext = '';
@@ -17,6 +18,10 @@ function scheduleMeasures() {
   clearTimeout(measuresTimer);
   const key = measuresKey();
   if (key !== measuresContext) {
+    if (key && typeof automaticForecast === 'function' && !forecastManualSelection && forecastIndex.length) {
+      clearTimeout(fieldRefreshTimer);
+      fieldRefreshTimer = setTimeout(refreshPublishedForecast, 450);
+    }
     measuresContext = key;
     measuresGeneration++;
     measuresRequest?.abort();
@@ -50,6 +55,11 @@ async function loadMeasures() {
     const raw = manualMeasures || await currwindClient.readDay(date,request.signal);
     if (generation !== measuresGeneration || key !== measuresKey()) return;
     jsonData = CurrWind.normalize({...raw,center,date});
+    if (manualMeasures?.meta) {
+      for (const field of ['wind_dir_ref','dir_ref','dir_convention','wind_speed_unit']) {
+        if (manualMeasures.meta[field]) jsonData.meta[field] = manualMeasures.meta[field];
+      }
+    }
     if (manualMeasures) jsonData.meta.ingest_source = 'manual_json';
     const stats = jsonData.meta.ingest_stats;
     const count = stats.valid_current + stats.valid_wind;
@@ -74,6 +84,10 @@ function updateMeasuresStatus() {
     el.textContent = measuresState.message + (measuresDate !== todayISO() ? ' · storico' : '') + (manualMeasures ? ' · file' : '');
   }
   const dialog = document.getElementById('operationDialog');
+  if (dialog.open && dialog.dataset.view === 'forecast') {
+    renderWindCheck();
+    if (typeof VenueMemory !== 'undefined') VenueMemory.render();
+  }
   const sourceStatus = document.getElementById('sourceMeasuresStatus');
   if (sourceStatus) sourceStatus.textContent = measuresState.message + ' · ' + measuresDate;
   if (dialog.open && dialog.dataset.view === 'measures') {
@@ -120,7 +134,9 @@ function renderOperationalPanel() {
   updateMeasuresStatus();
   requestAnimationFrame(refreshMapSize);
 }
-function refreshOperationalPanel() { renderOperationalPanel(); }
+function refreshOperationalPanel() {
+  renderOperationalPanel();
+}
 function showAreaPanel() { renderOperationalPanel(); }
 function resetBottomPanel() { renderOperationalPanel(); }
 function openOperation(view) {
@@ -163,8 +179,10 @@ function renderOperation(view) {
       <p class="detail-list">La ricerca dei rilevamenti copre sempre 10 NM dal centro, indipendentemente dal raggio del campo.</p>
       <div class="secondary-actions"><button class="btn btn-accent" onclick="closeOperation();startDraw()">Sposta centro</button><button class="btn btn-ghost" onclick="closeOperation();clearArea()">Rimuovi campo</button></div>` : '<p class="detail-list">Indica il centro geografico del campo: la ricerca partirà automaticamente.</p><button class="btn btn-accent" onclick="closeOperation();startDraw()">Fissa centro sulla mappa</button>';
   } else if (view === 'forecast') {
-    html = '<section id="latestForecastHTML" aria-label="Ultimo forecast HTML"></section>' + activeForecastCard() + `<p class="detail-list">${forecastContext?.event?.valid_date !== measuresDate ? 'La data della previsione non coincide con quella dei rilevamenti.' : 'Data coerente con i rilevamenti selezionati.'}</p>
-      <button class="btn btn-ghost" onclick="closeOperation();document.getElementById('screenshotInput').click()">Carica screenshot meteo</button>`;
+    html = activeForecastCard() + `<section id="windCheck"></section><section id="venueMemory"></section><p class="detail-list">${forecastContext?.event?.valid_date !== measuresDate ? 'La data della previsione non coincide con quella dei rilevamenti.' : 'Data coerente con i rilevamenti selezionati.'}</p>
+      <button class="btn btn-ghost" onclick="closeOperation();document.getElementById('screenshotInput').click()">Carica screenshot meteo</button>
+      <h3>Ultima pubblicazione · tutti i campi</h3>
+      <section id="latestForecastHTML" aria-label="Ultimo forecast HTML"></section>`;
   } else if (view === 'sources') {
     html = `<h3>CurrWindNav · entro 10 NM</h3><p class="detail-list" id="sourceMeasuresStatus">${escapeHTML(measuresState.message)} · ${measuresDate}</p>
       <div class="secondary-actions"><button class="btn btn-accent" onclick="openOperation('measures')">Vedi rilevamenti</button><a class="btn btn-ghost" href="https://currwindnav-web.vercel.app/" target="_blank" rel="noopener noreferrer">Apri CurrWindNav ↗</a></div>
@@ -179,6 +197,10 @@ function renderOperation(view) {
       <div class="secondary-actions"><button id="retryMeasures" class="btn btn-ghost" onclick="resumeAutomaticMeasures()">${manualMeasures?'Riprendi automatico':'Riprova ora'}</button><button id="manualObservation" class="btn btn-ghost" onclick="closeOperation();openObs()">Osservazione manuale</button><button id="importMeasures" class="btn btn-ghost" onclick="closeOperation();document.getElementById('fileInput').click()">Importa JSON</button></div>`;
   }
   document.getElementById('operationBody').innerHTML = html;
+  if (view === 'forecast') {
+    renderWindCheck();
+    if (typeof VenueMemory !== 'undefined') VenueMemory.render();
+  }
   if (view === 'forecast' && typeof renderLatestForecastHTML === 'function') renderLatestForecastHTML();
 }
 

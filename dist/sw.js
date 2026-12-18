@@ -3,8 +3,8 @@
 // arriva subito, ma l'app resta usabile senza connessione in campo.
 // Tieni allineato con APP_VERSION in index.html: cambiando il nome della cache
 // il vecchio contenuto viene eliminato all'activate e il deploy arriva pulito.
-const CACHE = 'sailweather-47.26-forecast-html';
-const SHELL = ['./', 'index.html', 'venues.json', 'manifest.json', 'icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'currwind.js', 'auto-currwind.js', 'auto-forecast.js', 'compact-layout.css'];
+const CACHE = 'sailweather-47.30-sync';
+const SHELL = ['./', 'index.html', 'venues.json', 'manifest.json', 'icon.svg', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'currwind.js', 'wind-check.js', 'venue-memory.js', 'review-sync.js', 'auto-currwind.js', 'auto-forecast.js', 'compact-layout.css'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));

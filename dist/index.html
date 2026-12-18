@@ -660,7 +660,7 @@ html, body { height: 100%; background: var(--bg); color: var(--text);
 // l'anno cambia solo a gennaio. Serve a capire a colpo d'occhio se il telefono
 // ha davvero caricato l'ultimo deploy o è rimasto su una copia in cache.
 // NOTA: quando la cambi, allinea anche CACHE in sw.js.
-const APP_VERSION = '47.26-forecast-html';
+const APP_VERSION = '47.30-sync';
 ['appVer', 'appVerSettings'].forEach(id => {
   const el = document.getElementById(id);
   if (el) el.textContent = 'v' + APP_VERSION;
@@ -982,7 +982,7 @@ function onFileLoaded(e) {
       }
       if (!areaCenter) { showToast('Fissa prima il centro campo per filtrare il JSON entro 10 NM.'); return; }
       if (!CurrWind.validDate(d.meta?.from) || d.meta.from !== d.meta.to || d.meta.from !== measuresDate) { showToast('Seleziona la data del file e importa un JSON di una sola giornata.',5000); return; }
-      manualMeasures = {sessioni:d.measurements || [],venti:d.wind || [],markers:d.markers || []};
+      manualMeasures = {meta:d.meta,sessioni:d.measurements || [],venti:d.wind || [],markers:d.markers || []};
       loadMeasures();
       showToast(`✅ Caricato JSON da file: ${f.name}`, 4000);
     } catch { alert('Errore nel parsing JSON'); }
@@ -1030,7 +1030,7 @@ async function loadDemoJson() {
     const demo = await r.json();
     if (!areaCenter) { showToast('Fissa prima il centro campo.'); return; }
     setMeasuresDate('2026-08-26');
-    manualMeasures = {sessioni:demo.measurements || [],venti:demo.wind || [],markers:demo.markers || []};
+    manualMeasures = {demo:true,meta:demo.meta,sessioni:demo.measurements || [],venti:demo.wind || [],markers:demo.markers || []};
     await loadMeasures();
     showToast('🧪 Demo storica 2026-08-26: rilevamenti filtrati sulla mappa.', 5000);
     setStatus('Demo storica caricata', 'ready');
@@ -1100,16 +1100,23 @@ function activeForecastCard() {
   const ev = forecastContext.event;
   const w = forecastContext.wind || {};
   const rel = forecastContext.reliability || {};
+  const item = forecastIndex.find(f=>f.path===activeForecastPath);
+  const report = item?.linked_report_html;
+  const reportLink = typeof report === 'string' && /^reports\/[a-zA-Z0-9_./-]+\.html$/.test(report) && !report.includes('..') &&
+    Date.now() >= Date.parse(item.issued_at) && Date.now()-Date.parse(item.issued_at)<86400000
+    ? `<a class="btn btn-ghost" target="_blank" rel="noopener noreferrer" href="${report}?v=${encodeURIComponent(item.revision || '')}">Apri report del campo attivo ↗</a>` : '';
   const selector = forecastIndex.length
     ? `<div style="margin-bottom:8px">
         <label class="info-label" for="forecastSelect">Forecast attivo</label>
         <select id="forecastSelect" onchange="selectForecast(this.value)" style="width:100%;margin-top:4px;background:var(--s2);color:var(--text);border:1px solid var(--border);border-radius:8px;padding:8px">
-          ${forecastIndex.map(f => `<option value="${f.path}" ${f.path===activeForecastPath?'selected':''}>${f.label}</option>`).join('')}
+          ${forecastIndex.map(f => `<option value="${f.path}" ${f.path===activeForecastPath?'selected':''}>${escapeHTML([f.race_area,f.label].filter(Boolean).join(' · '))}</option>`).join('')}
         </select>
+        ${forecastManualSelection ? '<button class="btn btn-ghost" onclick="resumeAutomaticForecast()">Torna al campo più vicino</button>' : automaticForecast()?.path === activeForecastPath ? 'Campo più vicino per la data scelta' : 'Solo consultazione · nessuna corrispondenza attiva'}
       </div>`
     : '';
   return `<div class="src-note">
     ${selector}
+    ${reportLink}
     <b>Previsione ufficiale del giorno</b><br>
     ${ev.valid_date || 'data n/d'} · ${ev.race_area || ev.venue || 'venue n/d'}<br>
     Vento baseline <b>${w.central_speed_kn || '—'} kt</b> · <b>${w.central_direction_deg || '—'}°</b>
@@ -1127,7 +1134,10 @@ function workflowStepsHTML() {
 
 async function selectForecast(path) {
   if (!path) return;
-  await loadForecastContext(path);
+  if (!await loadForecastContext(path)) {
+    showToast('Previsione non caricata. Rimane attiva la precedente.', 4000);
+    return;
+  }
   if (CurrWind.validDate(forecastContext?.event?.valid_date)) setMeasuresDate(forecastContext.event.valid_date);
   renderOperation('forecast');
   resetBottomPanel();
@@ -1141,8 +1151,8 @@ async function loadForecastIndex() {
     const idx = await r.json();
     forecastIndex = Array.isArray(idx.forecasts) ? idx.forecasts : [];
     if (typeof updateLatestReport === 'function') updateLatestReport({...idx, forecasts:forecastIndex});
-    const latest = forecastIndex.find(f => f.is_latest) || forecastIndex[0];
-    if (latest && latest.path) activeForecastPath = latest.path;
+    const latest = automaticForecast() || forecastIndex.find(f => f.is_latest) || forecastIndex[0];
+    if (!forecastManualSelection && latest && latest.path) activeForecastPath = latest.path;
     return forecastIndex;
   } catch {
     forecastIndex = [];
@@ -1150,12 +1160,16 @@ async function loadForecastIndex() {
   }
 }
 
+let forecastLoadGeneration = 0;
 async function loadForecastContext(path = activeForecastPath) {
   try {
-    activeForecastPath = path;
+    const generation = ++forecastLoadGeneration;
     const r = await fetch(path, { cache:'no-store' });
     if (!r.ok) return null;
-    forecastContext = await r.json();
+    const next = await r.json();
+    if (generation !== forecastLoadGeneration || !next?.event || !next.wind) return null;
+    activeForecastPath = path;
+    forecastContext = next;
     refreshOperationalPanel();
     console.log('forecast_context caricato', forecastContext);
     return forecastContext;
@@ -1167,7 +1181,7 @@ async function loadForecastContext(path = activeForecastPath) {
 
 async function loadLatestForecastContext() {
   await loadForecastIndex();
-  return loadForecastContext(activeForecastPath);
+  if (!forecastManualSelection) return loadForecastContext(activeForecastPath);
 }
 
 
@@ -3031,7 +3045,8 @@ async function runNowcast() {
   nowcastBusy = true;
   const selectedContext = measuresKey();
   const fc = forecastContext?.event?.forecast_center;
-  const forecast = forecastContext?.event?.valid_date === measuresDate && CurrWind.validCoords(fc?.lat,fc?.lon) && CurrWind.distance({lat:center.lat,lon:center.lng},fc) <= 10 ? forecastContext : null;
+  const correctArea = forecastManualSelection || automaticForecast()?.path === activeForecastPath;
+  const forecast = correctArea && forecastContext?.event?.valid_date === measuresDate && CurrWind.validCoords(fc?.lat,fc?.lon) && CurrWind.distance({lat:center.lat,lon:center.lng},fc) <= 10 ? forecastContext : null;
   openNowcastLoading();
   const setStep = t => { const el = document.getElementById('ncStep'); if (el) el.textContent = t; };
   try {
@@ -3682,8 +3697,11 @@ if ('serviceWorker' in navigator) {
 }
 </script>
 <script src="currwind.js"></script>
-<script src="auto-currwind.js"></script>
+<script src="wind-check.js"></script>
+<script src="review-sync.js"></script>
+<script src="venue-memory.js"></script>
 <script src="auto-forecast.js"></script>
+<script src="auto-currwind.js"></script>
 </body>
 </html>
 

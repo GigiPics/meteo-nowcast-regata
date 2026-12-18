@@ -1,6 +1,28 @@
 // Follow the active forecast's revisions without replacing a manual selection.
 let forecastRefreshBusy = false;
 let forecastManualSelection = false;
+function nearestForecast(items, center, date) {
+  if (!center || !CurrWind.validCoords(center.lat,center.lng)) return null;
+  let best = null, limit = 10;
+  for (const item of items) {
+    const fc = item.forecast_center;
+    if (!item.path || (item.date || item.valid_date) !== date || !CurrWind.validCoords(fc?.lat,fc?.lon)) continue;
+    const nm = CurrWind.distance({lat:center.lat,lon:center.lng},fc);
+    if (nm < limit || (nm === limit && (!best || item.path === activeForecastPath))) {
+      best = item;
+      limit = nm;
+    }
+  }
+  return best;
+}
+function automaticForecast() {
+  return nearestForecast(forecastIndex, nowcastCenter(), measuresDate);
+}
+function resumeAutomaticForecast() {
+  forecastManualSelection = false;
+  renderOperation('forecast');
+  refreshPublishedForecast();
+}
 const originalSelectForecast = selectForecast;
 selectForecast = async function(path) {
   forecastManualSelection = true;
@@ -17,22 +39,17 @@ async function refreshPublishedForecast() {
     if (!Array.isArray(index.forecasts)) return;
     forecastIndex = index.forecasts;
     updateLatestReport(index);
-    const center = nowcastCenter();
-    const matching = forecastIndex.find(item => {
-      const fc = item.forecast_center;
-      return (item.date || item.valid_date) === measuresDate && center &&
-        CurrWind.validCoords(fc?.lat,fc?.lon) &&
-        CurrWind.distance({lat:center.lat,lon:center.lng},fc) <= 10;
-    });
-    const selected = forecastManualSelection
+    const choose = () => forecastManualSelection
       ? forecastIndex.find(item => item.path === activeForecastPath)
-      : matching || forecastIndex.find(item => item.path === activeForecastPath);
+      : automaticForecast();
+    const selected = choose();
     if (!selected) return;
     const result = await fetch(selected.path, {cache:'no-store'});
     if (!result.ok) return;
     const next = await result.json();
     if (next.schema_version !== 'forecast_context.v1' || !next.event || !next.wind) return;
-    if (JSON.stringify(next) === JSON.stringify(forecastContext)) return;
+    if (nowcastBusy || choose()?.path !== selected.path) return;
+    if (activeForecastPath === selected.path && JSON.stringify(next) === JSON.stringify(forecastContext)) return;
     activeForecastPath = selected.path;
     forecastContext = next;
     refreshOperationalPanel();
