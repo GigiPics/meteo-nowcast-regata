@@ -5,209 +5,253 @@
   "event": {
     "name": "Youth Sailing World Championships 2026",
     "venue": "Vilamoura / Quarteira",
-    "race_area": "B — Loulé",
-    "valid_date": "2026-12-17",
-    "start_time_local": "12:00",
+    "race_area": "A — Vilamoura",
+    "valid_date": "2026-12-18",
+    "start_time_local": "10:30",
     "time_window_local": {
-      "from": "12:00",
+      "from": "10:30",
       "to": "17:00"
     },
     "timezone": "Europe/Lisbon",
     "forecast_center": {
-      "lat": 37.0628333,
-      "lon": -8.12975,
+      "lat": 37.0584167,
+      "lon": -8.1436667,
       "source": "Riferimento campo 14 dicembre confermato nel progetto"
     },
     "estimated_starts": [
-      "29er F 12:04 · Nacra 15 misto 12:11",
-      "29er M/Misto 14:04"
+      "420 F 10:34",
+      "ILCA 6 M 10:41",
+      "ILCA 6 F 10:48",
+      "420 M/Misto 13:04"
     ],
-    "class": "29er e Nacra 15"
+    "class": "420 e ILCA 6",
+    "schedule": [
+      {
+        "fleet": "420 F",
+        "warning": "10:30",
+        "estimated_start": "10:34",
+        "races": 3
+      },
+      {
+        "fleet": "ILCA 6 M",
+        "warning": "10:37",
+        "estimated_start": "10:41",
+        "races": 2
+      },
+      {
+        "fleet": "ILCA 6 F",
+        "warning": "10:44",
+        "estimated_start": "10:48",
+        "races": 2
+      },
+      {
+        "fleet": "420 M/Misto",
+        "warning": "13:00",
+        "estimated_start": "13:04",
+        "races": 2
+      }
+    ]
   },
-  "scenario": "A est della marina, verificare se le strisce in arrivo da W superano il settore dei moli e raggiungono il centro. Per 29er e Nacra il rischio è perdere velocità nel buco subito dietro la raffica. Con 290–300° il flusso può passare sulla fascia edificata. Se la destra di bolina, verso terra, alterna raffiche e salti scarichi, cercare continuità al centro o verso il largo. Un destro che arriva anche in boa con pressione cambia la lettura.",
+  "scenario": "WSW con rovesci. Dal primo pomeriggio probabile rotazione verso W e calo graduale. Il WNW resta uno scenario secondario. Con il WSW il lato aperto riceve bene le bande, ma anche l’onda corta. Per 420 e ILCA confrontare la velocità nelle serie di onde prima di scegliere la sinistra per la sola raffica. Per il 420 la destra verso terra diventa interessante se il destro arriva fino alla boa con pressione. Se il mare si appiattisce a destra e il vento cala, il centro offre più continuità.",
   "reliability": {
     "overall": "media",
-    "direction_trend": "medio-alta",
-    "timing": "medio-bassa"
+    "timing": "medio-bassa",
+    "direction_trend": "media"
   },
   "wind": {
-    "central_speed_kn": "6–9 / 9–12",
-    "central_direction_deg": "270–290 / 280–300",
+    "central_speed_kn": "13–18 / 12–16 / 10–14",
+    "central_direction_deg": "240–260 / 245–270 / 255–280",
     "direction_reference": "magnetic",
-    "gusts_kn": "11–15 / 14–17",
+    "gusts_kn": "20–24 / 18–21 / 15–19",
     "hourly": [
+      {
+        "h": "10:00",
+        "direction_deg_range": [
+          240,
+          260
+        ],
+        "speed_kn_range": [
+          13,
+          18
+        ],
+        "gust_kn_range": [
+          20,
+          24
+        ],
+        "trend": "Rovesci, punte isolate a 26 kn"
+      },
       {
         "h": "11:00",
         "direction_deg_range": [
-          270,
-          295
+          240,
+          260
         ],
         "speed_kn_range": [
-          5,
-          8
+          14,
+          18
         ],
         "gust_kn_range": [
-          9,
-          13
+          20,
+          24
         ],
-        "trend": "Zone lucide possibili sotto costa"
+        "trend": "Possibili 20 kn medi sotto banda"
       },
       {
         "h": "12:00",
         "direction_deg_range": [
-          270,
-          290
+          240,
+          260
         ],
         "speed_kn_range": [
-          6,
-          9
+          13,
+          16
         ],
         "gust_kn_range": [
-          11,
-          15
+          18,
+          22
         ],
-        "trend": "Buchi a 4–5 kn tra le strisce"
+        "trend": "Possibili buchi dopo la pioggia"
       },
       {
         "h": "13:00",
         "direction_deg_range": [
-          275,
-          295
+          245,
+          270
         ],
         "speed_kn_range": [
-          8,
-          11
-        ],
-        "gust_kn_range": [
-          13,
+          12,
           16
         ],
-        "trend": "Rinforzo possibile a partire da W"
+        "gust_kn_range": [
+          18,
+          21
+        ],
+        "trend": "Primi destri, picchi a 23 kn"
       },
       {
         "h": "14:00",
         "direction_deg_range": [
-          280,
-          300
+          250,
+          270
         ],
         "speed_kn_range": [
-          9,
-          12
+          11,
+          15
         ],
         "gust_kn_range": [
-          14,
-          17
+          16,
+          20
         ],
-        "trend": "Più componente da terra"
+        "trend": "Controllare la tenuta a W"
       },
       {
         "h": "15:00",
         "direction_deg_range": [
-          280,
-          300
+          255,
+          280
         ],
         "speed_kn_range": [
-          9,
-          12
+          10,
+          14
         ],
         "gust_kn_range": [
-          14,
-          17
+          15,
+          19
         ],
-        "trend": "Possibili punte a 18 kn"
+        "trend": "Possibile WNW a tratti"
       },
       {
         "h": "16:00",
         "direction_deg_range": [
-          285,
-          305
+          260,
+          280
         ],
         "speed_kn_range": [
           9,
-          12
+          13
+        ],
+        "gust_kn_range": [
+          14,
+          18
+        ],
+        "trend": "Buchi a 6–8 kn"
+      },
+      {
+        "h": "17:00",
+        "direction_deg_range": [
+          260,
+          285
+        ],
+        "speed_kn_range": [
+          8,
+          13
         ],
         "gust_kn_range": [
           13,
           17
         ],
-        "trend": "Controllare la tenuta sulla costa"
-      },
-      {
-        "h": "17:00",
-        "direction_deg_range": [
-          285,
-          305
-        ],
-        "speed_kn_range": [
-          8,
-          11
-        ],
-        "gust_kn_range": [
-          12,
-          16
-        ],
-        "trend": "Possibile calo locale a 5–7 kn"
+        "trend": "Se si prolunga la permanenza in acqua"
       }
     ],
-    "alternative_weaker": "5–8 kn",
-    "alternative_stronger": "13–16 kn",
-    "spread_kn_14": [
-      6,
-      15
+    "alternative_weaker": "6–9 kn dopo le 13",
+    "alternative_stronger": "15–18 kn da SW nel primo pomeriggio",
+    "spread_kn_13": [
+      8,
+      19
     ]
   },
   "sea_state": {
     "wave_height_m": [
-      0.9,
-      1
+      1.3,
+      1.4
     ],
     "wave_period_s": [
-      7,
-      8
+      5,
+      6
     ],
-    "swell_from": "W",
-    "chop_from": "W–NW",
-    "local": "Il mare può apparire più piatto verso terra anche quando manca vento. Confrontare velocità e deriva ai due estremi della linea prima di attribuire il vantaggio al chop ridotto."
+    "swell_from": "W–SW",
+    "chop_from": "WSW–WNW",
+    "local": "Onda da W–SW circa 1,4 m a 5–6 s, verso 1,3 m a 6 s nel finale. Con il destro il chop da W–WNW può incrociare il treno da SW."
   },
   "temperature": {
     "air_c": [
-      13,
-      16
+      15,
+      17
     ],
-    "water_c": 16.9,
+    "water_c": 17,
     "water_status": "modelled",
     "air_minus_water_c": [
-      -4,
-      -1
+      -2,
+      0
     ]
   },
   "tide_current": {
     "low": {
-      "time": "14:14",
+      "time": "15:17",
       "height_m": 1.3
     },
-    "forecast_current": "Marea in calo da 1,7 m alle 12 alla bassa delle 14:14 (1,3 m), poi risalita verso 1,8 m alle 17. Possibile deriva superficiale verso E–ESE. Corrente da misurare ai due estremi della linea prima e dopo la bassa, senza presumere l’inversione alle 14:14."
+    "forecast_current": "Alta 08:50 (2,7 m), 1,7 m alle 13, bassa 15:17 (1,3 m), poi risalita. Possibile deriva da vento verso ENE, poi E. Verificare lo scarroccio sulle boe ai due estremi della linea. L’inversione della corrente può essere sfalsata rispetto alla bassa."
   },
   "weather": {
     "pressure_hpa": [
-      1021,
-      1019
+      1017,
+      1016
     ],
-    "rain": "Pressione in calo da 1021 a 1019 hPa entro le 15, poi stabile. Cielo coperto, possibile pioviggine isolata. Bassa probabilità di temporali. Con base scura, virga e calo di visibilità, attendersi un salto locale e ricontrollare il vento oltre la precipitazione."
+    "rain": "Coperto, 1017 hPa in calo a 1016. Pioggia intermittente più probabile fino alle 14, poi più isolata. Basi scure, visibilità in calo e aria più fredda anticipano possibili raffiche e salti. Rischio temporalesco basso."
   },
   "triggers": [
-    "Se dopo le 13 restano zone lucide estese e medie sotto 8 kn, prevale lo scenario debole di 5–8 kn.",
-    "Bande continue da W su linea e bolina, con media oltre 12 kn per 15–20 minuti, confermano lo scenario alto di 13–16 kn con punte a 18.",
-    "Un destro a 295–305° diventa tendenza se persiste 15–20 minuti anche al centro. Se sparisce a fine raffica resta un’oscillazione.",
-    "Con almeno 3 kn di differenza persistente tra costa e largo, valutare separatamente i due lati."
+    "Se linea e boa tengono 270–280° per 15–20 minuti anche dopo il rovescio, il destro è consolidato. A 290–300° controllare la discontinuità sotto costa.",
+    "Se due bande successive mantengono almeno 3 kn di vantaggio sullo stesso lato, privilegiare quella pressione.",
+    "Con zone lucide estese e medie sotto 10 kn dopo le 13, considerare 6–9 kn e onda residua.",
+    "Se da SW continuano ad arrivare bande compatte a 240–250°, il destro ritarda e possono restare 15–18 kn nel primo pomeriggio."
   ],
-  "bias_applied": "Rinforzo forte condizionato alla continuità della pressione. Nessun offset fisso.",
+  "bias_applied": "Nessuna correzione fissa. Destro a 290–300° subordinato alla persistenza, dopo il mancato rinforzo sul B del 17.",
   "sources_meta": {
-    "notes": "raw/sources/2026-12-17_predictwind_vilamoura_2026-12-17/source_notes.md",
+    "notes": "raw/sources/2026-12-18_predictwind_vilamoura_2026-12-18/source_notes.md",
     "models": "PWG PWE PWAi ECMWF ICON UKMO GFS AROME AIFS",
     "marine": "marine.json"
   },
-  "linked_report": "reports/2026-12-17_vilamoura-quarteira_93c9cee522/2026-12-17_b_loule.md",
-  "linked_report_html": "reports/2026-12-17_vilamoura-quarteira_93c9cee522/2026-12-17_b_loule.html",
-  "revision": "8b7f11fe8ad129125e2a7e338e8d6d60db9d70a8448ac4b790343fbccf81fe04"
+  "linked_report": "reports/2026-12-18_vilamoura-quarteira_8a42cd2d61/2026-12-18_a_vilamoura.md",
+  "linked_report_html": "reports/2026-12-18_vilamoura-quarteira_8a42cd2d61/2026-12-18_a_vilamoura.html",
+  "revision": "8bbdace208ab69ec6e204cd5f6202773facbfa190508e9b92a0ea5732af9cf17"
 }
